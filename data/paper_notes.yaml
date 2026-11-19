@@ -1,0 +1,57 @@
+"2611.19649":
+  group: llm
+  selected: true
+  summary: "Training-free, pipelined speculative decoding for looped language models."
+  contribution: "Trained DFlash draft models, explored training strategies for smaller and faster drafters, and reproduced LoopAhead without publicly available source code."
+"2610.36592":
+  group: science
+  selected: true
+  summary: "Interactive 4D worlds for scientific experimentation."
+  contribution: "Developed laboratory digital twins and 4D scene reconstructions, including trajectories for robot simulation training data."
+"2610.28512":
+  group: science
+"2610.02179":
+  group: llm
+  selected: true
+  summary: "Understanding how learning from multiple teachers shapes model capabilities."
+  contribution: "Investigated optimizer-dependent gradient dynamics and the directions and magnitudes of model weight-matrix updates."
+"2609.36914":
+  group: agents
+"2608.12841":
+  group: agents
+  selected: true
+  summary: "Research agents that improve through experimentation, evaluation, and persistent memory."
+  contribution: "Built the self-improving agent harness with persistent memory, alongside the financial data and evaluation framework."
+"202608.0213":
+  group: science
+  contribution: "Primarily responsible for digital twins and 4D scene reconstruction of scientific laboratory environments."
+"2606.02915":
+  group: agents
+"2601.12259":
+  group: agents
+  contribution: "Built the FutureX-Finance dataset and benchmark, including price and directional-momentum tasks across 150 companies."
+"2512.00417":
+  group: agents
+  contribution: "Designed financial tasks, collected data, built reference answers and scoring rubrics, and implemented the agent framework and evaluation experiments."
+"2505.06708":
+  group: llm
+  selected: true
+  award: "NeurIPS 2025 Best Paper · Coauthor"
+"2502.17925":
+  group: llm
+  selected: true
+  summary: "Guiding theorem-proving search with predictions of proof progress."
+  contribution: "Generated proof-search tree data, trained proof-progress predictors, and integrated progress guidance into LeanCopilot."
+  note: "Author order shown follows the original arXiv submission."
+"2410.15700":
+  group: llm
+  selected: true
+  award: "AI4Math 2025 Workshop · Best Paper Honorable Mention"
+  summary: "Expert iteration and critic-guided search for formal mathematical reasoning."
+  contribution: "Built the critic model, integrated critic-guided tactic selection, and constructed proof data through expert-iteration search."
+"anie.202416506":
+  group: science
+  contribution: "Applied Uni-Mol to electrolyte safety prediction and implemented molecular subgraph interpretation with Monte Carlo tree search and Shapley values."
+"2403.04968":
+  group: science
+  contribution: "Developed active query-based collaborative perception and pose-guided selection, and conducted the multi-agent experiments."

@@ -1,4 +1,12 @@
 - year: 2026
+  title: "LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers"
+  authors: "Siqi Zhu, Suozhi Huang, Yi Zhao, and Jiaxuan You"
+  venue: "arXiv preprint"
+  links:
+    - label: Paper
+      url: "https://arxiv.org/abs/2611.19649"
+
+- year: 2026
   title: "LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation"
   authors: "Suozhi Huang*, Kelsey Fu*, Binxu Li, Luna Lyu, Kaize Wu, Wenbo Lu, David Smerkous, Jiahan Li, Siqi Zhu, Zhizhou Sha, Jiacheng Guo, Zhixuan Liang, Shilong Liu, Le Cong, and Mengdi Wang"
   venue: "arXiv preprint · * Equal contribution"

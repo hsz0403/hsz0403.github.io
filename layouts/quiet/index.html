@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suozhi Huang · Princeton University</title>
+  <meta name="description" content="Suozhi Huang is a Ph.D. student at Princeton University researching LLM agents, learning and reasoning, world models, and AI for science.">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="Suozhi Huang · Princeton University">
+  <meta property="og:description" content="LLM agents, learning and reasoning, world models, and AI for science.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <link rel="stylesheet" href="{{ "css/quiet-home.css" | relURL }}">
+  <script src="{{ "js/quiet-home.js" | relURL }}" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#about">Skip to content</a>
+<header class="site-header"><nav class="shell nav" aria-label="Main navigation">
+  <a class="wordmark" href="#about">Suozhi Huang</a>
+  <div class="nav-links"><a href="#research">Research</a><a href="#publications">Publications</a><a href="{{ "uploads/CV_suozhi_huang.pdf" | relURL }}">CV</a></div>
+</nav></header>
+<main class="shell">
+  <section class="about" id="about" aria-labelledby="name">
+    <div class="intro">
+      <p class="eyebrow">Princeton University · Electrical and Computer Engineering</p>
+      <h1 id="name">Suozhi Huang</h1>
+      <p class="role">Ph.D. Student &amp; Researcher</p>
+      <div class="bio">
+        <p>I am a Ph.D. student in Electrical and Computer Engineering at Princeton University, advised by <a href="https://ece.princeton.edu/people/mengdi-wang">Prof. Mengdi Wang</a>. My research focuses on building and evaluating LLM agents for expert-level reasoning and decision-making in complex, dynamic environments. I am particularly interested in agentic reasoning, model adaptation, and reliable evaluation in real-world and scientific domains. I am also interested in Prof. Wang’s <a href="https://ai4labos.com/">LabOS</a> initiative and its vision of AI-XR co-scientists that collaborate with human researchers in real-world scientific workflows.</p>
+        <p>My recent work spans agent evaluation and future prediction, multimodal agent systems, LLM architectures, and formal theorem proving. Before joining Princeton, I received my B.E. in Computer Science from Tsinghua University’s Yao Class. I began my research in collaborative robotic perception and later worked on AI for science and formal mathematical reasoning.</p>
+        <p>I have been fortunate to work with Prof. Anima Anandkumar at <a href="https://tensorlab.cms.caltech.edu/">Caltech</a>; Dr. Zheng Yuan and <a href="https://research.cuhk.edu.hk/en/persons/dahua-lin/">Prof. Dahua Lin</a> through <a href="https://github.com/InternLM/InternLM-Math">InternLM-Math</a>; and <a href="https://engineering.nyu.edu/faculty/chen-feng">Prof. Chen Feng</a> and <a href="https://yimingli-page.github.io/">Dr. Yiming Li</a> at NYU. At Princeton, I have also worked with Prof. Dmitry Abanin on quantum error correction and cooling.</p>
+      </div>
+      <div class="contact-links" aria-label="Contact and profiles"><a href="mailto:suozhi.huang@princeton.edu">Email</a><a href="https://scholar.google.com/citations?user=_hqTvrYAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/hsz0403">GitHub</a><a href="https://www.linkedin.com/in/suozhi-huang-2337a01b8">LinkedIn</a><a href="{{ "uploads/CV_suozhi_huang.pdf" | relURL }}">Curriculum vitae</a></div>
+    </div>
+    <aside class="portrait">
+      {{ with site.GetPage "authors/admin" }}{{ with .Resources.GetMatch "avatar.*" }}
+      <img src="{{ .RelPermalink }}" alt="Suozhi Huang" width="720" height="1280" fetchpriority="high">
+      {{ end }}{{ end }}
+      <p>Princeton, New Jersey</p>
+    </aside>
+  </section>
+
+  <section class="research section" id="research" aria-labelledby="research-heading">
+    <div class="section-heading"><h2 id="research-heading">Research interests</h2><p>From learning and reasoning to agents that act in the world.</p></div>
+    <div class="research-row"><h3>Agents, Memory &amp; <br>Self-Improvement</h3><div><p>I build research-agent harnesses, persistent memory, and evaluation frameworks that connect experimentation with feedback. My work also examines how to measure agent capabilities on expert-level financial and forecasting tasks.</p><p class="work-links"><a href="#paper-2608-12841">AQuA</a><a href="#paper-2512-00417">CryptoBench</a><a href="#paper-2601-12259">FutureX-Pro</a></p></div></div>
+    <div class="research-row"><h3>LLM Learning, <br>Reasoning &amp; Inference</h3><div><p>I study how language models learn, search, and use computation. In <a href="#paper-2610-02179">multi-teacher on-policy distillation</a>, I investigate optimizer-dependent gradient dynamics and weight updates. In <a href="#paper-2611-19649">LoopFill</a>, I trained DFlash drafters, explored smaller and faster draft models, and reproduced the LoopAhead baseline.</p><p>My earlier work includes critic-guided search and expert-iteration data construction for <a href="#paper-2410-15700">InternLM2.5-StepProver</a>, and proof-progress prediction and LeanCopilot integration for <a href="#paper-2502-17925">LeanProgress</a>. I am also a coauthor of <a href="#paper-2505-06708">Gated Attention</a>, a NeurIPS 2025 Best Paper.</p><p class="work-links"><a href="#paper-2611-19649">LoopFill</a><a href="#paper-2610-02179">Distillation</a><a href="#paper-2410-15700">StepProver</a><a href="#paper-2502-17925">LeanProgress</a><a href="#paper-2505-06708">Gated Attention</a></p></div></div>
+    <div class="research-row"><h3>World Models &amp; <br>AI for Science</h3><div><p>I work on digital twins and 4D reconstruction of scientific laboratories, including trajectory construction for robot simulation training data. My broader work spans collaborative perception, weather forecasting, molecular properties, and quantum systems.</p><p class="work-links"><a href="#paper-2610-36592">LabWorld</a><a href="#paper-202608-0213">Agentic Laboratories</a><a href="#paper-2610-28512">GraphCast-Mamba</a><a href="#paper-2403-04968">ActFormer</a></p></div></div>
+  </section>
+
+  <section class="section publications" id="publications" aria-labelledby="publications-heading">
+    <div class="section-heading"><h2 id="publications-heading">Publications &amp; projects</h2><a href="https://scholar.google.com/citations?user=_hqTvrYAAAAJ&amp;hl=en">Google Scholar</a></div>
+    <div class="filters" role="group" aria-label="Filter publications" hidden><button type="button" data-filter="selected" aria-pressed="true">Selected</button><button type="button" data-filter="all" aria-pressed="false">All papers</button><button type="button" data-filter="agents" aria-pressed="false">Agents &amp; Memory</button><button type="button" data-filter="llm" aria-pressed="false">LLM Learning &amp; Reasoning</button><button type="button" data-filter="science" aria-pressed="false">World Models &amp; Science</button></div>
+    <p class="filter-status" aria-live="polite"></p>
+    <div class="paper-list">
+    {{ range site.Data.publications }}
+      {{ $key := path.Base (index .links 0).url }}
+      {{ $note := index site.Data.paper_notes $key }}
+      <article class="paper" id="paper-{{ replace $key "." "-" }}" data-group="{{ $note.group }}" data-selected="{{ if $note.selected }}true{{ else }}false{{ end }}">
+        <div class="paper-year">{{ .year }}</div><div class="paper-body">
+          {{ with $note.award }}<p class="award">{{ . }}</p>{{ end }}
+          <h3><a href="{{ (index .links 0).url }}">{{ .title }}</a></h3>
+          {{ with $note.summary }}<p class="paper-summary">{{ . }}</p>{{ end }}
+          <p class="authors">{{ replace .authors "Suozhi Huang" "<strong>Suozhi Huang</strong>" | safeHTML }}</p>
+          <div class="paper-meta"><span>{{ .venue }}</span>{{ range .links }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</div>
+          {{ with $note.note }}<p class="paper-note">{{ . }}</p>{{ end }}
+          {{ with $note.contribution }}<details><summary>My contribution</summary><p>{{ . }}</p></details>{{ end }}
+        </div>
+      </article>
+    {{ end }}
+    </div>
+    <p class="publication-footnote">* Equal contribution. Preprints are labeled separately from published work.</p>
+  </section>
+</main>
+<footer class="shell footer"><p>© {{ now.Year }} Suozhi Huang</p><a href="mailto:suozhi.huang@princeton.edu">suozhi.huang@princeton.edu</a><a href="#about">Back to top</a></footer>
+</body>
+</html>
