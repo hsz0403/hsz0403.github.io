@@ -36,7 +36,8 @@
 "2505.06708":
   group: llm
   selected: true
-  award: "NeurIPS 2025 Best Paper · Coauthor"
+  award: "NeurIPS 2025 · Best Paper Award · Coauthor"
+  award_url: "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/"
 "2502.17925":
   group: llm
   selected: true
@@ -46,7 +47,8 @@
 "2410.15700":
   group: llm
   selected: true
-  award: "AI4Math 2025 Workshop · Best Paper Honorable Mention"
+  award: "ICML 2025 AI4Math Workshop · Best Paper Honorable Mention (Runner-Up)"
+  award_url: "https://sites.google.com/view/ai4mathworkshopicml2025/awards"
   summary: "Expert iteration and critic-guided search for formal mathematical reasoning."
   contribution: "Built the critic model, integrated critic-guided tactic selection, and constructed proof data through expert-iteration search."
 "anie.202416506":

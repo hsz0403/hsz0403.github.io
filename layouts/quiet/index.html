@@ -28,7 +28,7 @@
       <div class="bio">
         <p>I am a Ph.D. student in Electrical and Computer Engineering at Princeton University, advised by <a href="https://ece.princeton.edu/people/mengdi-wang">Prof. Mengdi Wang</a>. My research focuses on building and evaluating LLM agents for expert-level reasoning and decision-making in complex, dynamic environments. I am particularly interested in agentic reasoning, model adaptation, and reliable evaluation in real-world and scientific domains. I am also interested in Prof. Wang’s <a href="https://ai4labos.com/">LabOS</a> initiative and its vision of AI-XR co-scientists that collaborate with human researchers in real-world scientific workflows.</p>
         <p>My recent work spans agent evaluation and future prediction, multimodal agent systems, LLM architectures, and formal theorem proving. Before joining Princeton, I received my B.E. in Computer Science from Tsinghua University’s Yao Class. I began my research in collaborative robotic perception and later worked on AI for science and formal mathematical reasoning.</p>
-        <p>I have been fortunate to work with Prof. Anima Anandkumar at <a href="https://tensorlab.cms.caltech.edu/">Caltech</a>; Dr. Zheng Yuan and <a href="https://research.cuhk.edu.hk/en/persons/dahua-lin/">Prof. Dahua Lin</a> through <a href="https://github.com/InternLM/InternLM-Math">InternLM-Math</a>; and <a href="https://engineering.nyu.edu/faculty/chen-feng">Prof. Chen Feng</a> and <a href="https://yimingli-page.github.io/">Dr. Yiming Li</a> at NYU. At Princeton, I have also worked with Prof. Dmitry Abanin on quantum error correction and cooling.</p>
+        <p>I have been fortunate to work with Prof. Anima Anandkumar at <a href="https://www.bbe.caltech.edu/people/anima-anandkumar">Caltech</a>; Dr. Zheng Yuan and <a href="https://research.cuhk.edu.hk/en/persons/dahua-lin/">Prof. Dahua Lin</a> through <a href="https://github.com/InternLM/InternLM-Math">InternLM-Math</a>; and <a href="https://engineering.nyu.edu/faculty/chen-feng">Prof. Chen Feng</a> and <a href="https://yimingli-page.github.io/">Dr. Yiming Li</a> at NYU. At Princeton, I have also worked with Prof. Dmitry Abanin on quantum error correction and cooling.</p>
       </div>
       <div class="contact-links" aria-label="Contact and profiles"><a href="mailto:suozhi.huang@princeton.edu">Email</a><a href="https://scholar.google.com/citations?user=_hqTvrYAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/hsz0403">GitHub</a><a href="https://www.linkedin.com/in/suozhi-huang-2337a01b8">LinkedIn</a><a href="{{ "uploads/CV_suozhi_huang.pdf" | relURL }}">Curriculum vitae</a></div>
     </div>
@@ -53,11 +53,11 @@
     <p class="filter-status" aria-live="polite"></p>
     <div class="paper-list">
     {{ range site.Data.publications }}
-      {{ $key := path.Base (index .links 0).url }}
+      {{ $key := replaceRE `v[0-9]+$` "" (path.Base (index .links 0).url) }}
       {{ $note := index site.Data.paper_notes $key }}
       <article class="paper" id="paper-{{ replace $key "." "-" }}" data-group="{{ $note.group }}" data-selected="{{ if $note.selected }}true{{ else }}false{{ end }}">
         <div class="paper-year">{{ .year }}</div><div class="paper-body">
-          {{ with $note.award }}<p class="award">{{ . }}</p>{{ end }}
+          {{ with $note.award }}<p class="award">{{ if $note.award_url }}<a href="{{ $note.award_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</p>{{ end }}
           <h3><a href="{{ (index .links 0).url }}">{{ .title }}</a></h3>
           {{ with $note.summary }}<p class="paper-summary">{{ . }}</p>{{ end }}
           <p class="authors">{{ replace .authors "Suozhi Huang" "<strong>Suozhi Huang</strong>" | safeHTML }}</p>

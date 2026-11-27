@@ -8,15 +8,14 @@
 
 - year: 2026
   title: "LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation"
-  authors: "Suozhi Huang*, Kelsey Fu*, Binxu Li, Luna Lyu, Kaize Wu, Wenbo Lu, David Smerkous, Jiahan Li, Siqi Zhu, Zhizhou Sha, Jiacheng Guo, Zhixuan Liang, Shilong Liu, Le Cong, and Mengdi Wang"
+  authors: "Suozhi Huang*, Kelsey Fu*, Binxu Li, Luna Lyu, Lezhi Tan, Kaize Wu, Wenbo Lu, David Smerkous, Jiahan Li, Siqi Zhu, Zhizhou Sha, Jiacheng Guo, Zhixuan Liang, Shilong Liu, Le Cong, and Mengdi Wang"
   venue: "arXiv preprint · * Equal contribution"
   links:
     - label: Paper
-      url: "https://arxiv.org/abs/2610.36592"
-    - label: Project
-      url: "https://hsz0403.github.io/labworld/"
-    - label: Code
-      url: "https://github.com/hsz0403/labworld"
+      url: "https://arxiv.org/abs/2610.36592v2"
+    # Previous Project and Code URLs returned public 404 responses on 2026-11-27.
+    # Restore only after https://hsz0403.github.io/labworld/ and
+    # https://github.com/hsz0403/labworld become publicly accessible.
 
 - year: 2026
   title: "GraphCast-Mamba: Learning Non-Markovian Corrections for Weather Forecasting"
