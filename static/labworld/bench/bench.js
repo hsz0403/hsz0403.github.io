@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {strings} from './strings.js';
+import {PlacementGuard} from './placement-guard.js';
 
 const $=id=>document.getElementById(id), viewport=$('viewport');
 let lang='en';
@@ -11,6 +12,7 @@ const t=key=>strings[lang][key]||key;
 const label=value=>typeof value==='string'?value:(value?.[lang]||value?.en||'');
 let selected=null, root=null, manifest=null, sourceMode=false, flight=false, dragEnabled=false, dragging=null, look=null, paused=false;
 const assets=new Map(), keys=new Set();
+let placementGuard=null, placement=null;
 let statusKey='helpOrbit', statusSuffix='';
 function status(key,suffix=''){statusKey=key;statusSuffix=suffix;$('status').textContent=t(key)+suffix;}
 function updateLanguage(value){
@@ -89,20 +91,49 @@ function select(id){
  if(selected?.joints?.length){const note=document.createElement('p');note.className='muted';note.dataset.i18n='jointNote';note.textContent=t('jointNote');$('joints').append(note);}
  status(flight?'helpFly':'helpOrbit');render();
 }
+function applyJoint(j,value){
+ j.value=THREE.MathUtils.clamp(value,j.min,j.max);
+ if(j.unit==='m'){j.object.position.copy(j.restPosition);j.object.position[j.axis]+=j.value-(j.rest||0);}
+ else{const axis=new THREE.Vector3(j.axis==='x'?1:0,j.axis==='y'?1:0,j.axis==='z'?1:0);j.object.quaternion.copy(j.restQuaternion).multiply(new THREE.Quaternion().setFromAxisAngle(axis,j.value-(j.rest||0)));}
+}
+function syncJoint(j){
+ const input=$(`joint-${j.node}`);if(input){input.value=j.value;const output=input.parentElement.querySelector('output');output.textContent=j.unit==='m'?`${Math.round(j.value*1000)} mm`:`${Math.round(j.value*180/Math.PI)}°`;}
+}
 function setJoint(node,value){
  for(const a of assets.values())for(const j of a.joints||[])if(j.node===node){
-  j.value=THREE.MathUtils.clamp(value,j.min,j.max);
-  if(j.unit==='m'){j.object.position.copy(j.restPosition);j.object.position[j.axis]+=j.value-(j.rest||0);}
-  else{const axis=new THREE.Vector3(j.axis==='x'?1:0,j.axis==='y'?1:0,j.axis==='z'?1:0);j.object.quaternion.copy(j.restQuaternion).multiply(new THREE.Quaternion().setFromAxisAngle(axis,j.value-(j.rest||0)));}
-  const input=$(`joint-${node}`);if(input){input.value=j.value;const output=input.parentElement.querySelector('output');output.textContent=j.unit==='m'?`${Math.round(j.value*1000)} mm`:`${Math.round(j.value*180/Math.PI)}°`;}
-  render();return j.value;
+  const start=j.value,end=THREE.MathUtils.clamp(value,j.min,j.max);
+  const radius=new THREE.Box3().setFromObject(a.object).getSize(new THREE.Vector3()).length();
+  const result=placementGuard.transition(a.id,t=>applyJoint(j,start+(end-start)*t),Math.abs(end-start)*(j.unit==='m'?1:radius));
+  syncJoint(j);status(result.blocked?'blocked':(dragEnabled?'helpDrag':'helpOrbit'));render();return j.value;
  }
 }
-function resetAsset(a){a.object.position.copy(a.restPosition);a.object.quaternion.copy(a.restQuaternion);for(const j of a.joints||[])setJoint(j.node,j.rest||0);}
-function resetAll(){for(const a of assets.values())resetAsset(a);render();}
+function restPose(a){a.object.position.copy(a.restPosition);a.object.quaternion.copy(a.restQuaternion);for(const j of a.joints||[])applyJoint(j,j.rest||0);}
+function resetAsset(a){
+ const saved={position:a.object.position.clone(),quaternion:a.object.quaternion.clone(),joints:a.joints.map(j=>j.value)};
+ restPose(a);placementGuard.refresh(a.id);
+ const conflict=placementGuard.conflict(a.id);
+ if(conflict){a.object.position.copy(saved.position);a.object.quaternion.copy(saved.quaternion);a.joints.forEach((j,i)=>applyJoint(j,saved.joints[i]));placementGuard.refresh(a.id);}
+ a.joints.forEach(syncJoint);status(conflict?'resetBlocked':'helpOrbit');return !conflict;
+}
+function resetAll(){for(const a of assets.values())restPose(a);placementGuard.refreshAll();selected?.joints.forEach(syncJoint);status('helpOrbit');render();}
+function moveAsset(id,point){
+ const a=assets.get(id);if(!a?.movable)return {blocked:true,obstacle:'fixed',fraction:0};
+ const result=placementGuard.move(id,point.isVector3?point:new THREE.Vector3(...point));
+ status(result.blocked?'blocked':'helpDrag');render();return result;
+}
 $('object').onchange=()=>select($('object').value);$('reset').onclick=()=>{if(selected)resetAsset(selected);render();};$('reset-all').onclick=resetAll;
 $('focus').onclick=()=>{if(!selected)return;const bounds=new THREE.Box3().setFromObject(selected.object),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3()).length();setCamera({position:center.clone().add(new THREE.Vector3(.8,.7,1.2).multiplyScalar(Math.max(.13,size))).toArray(),target:center.toArray(),fov:42});};
-function rotate(angle){if(!selected?.movable)return;const worldCenter=new THREE.Box3().setFromObject(selected.object).getCenter(new THREE.Vector3()),worldPosition=selected.object.getWorldPosition(new THREE.Vector3()),delta=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),angle);worldPosition.sub(worldCenter).applyQuaternion(delta).add(worldCenter);selected.object.position.copy(selected.object.parent.worldToLocal(worldPosition));selected.object.quaternion.premultiply(delta);render();}
+function rotate(angle){
+ if(!selected?.movable)return;
+ const a=selected,box=new THREE.Box3().setFromObject(a.object),center=box.getCenter(new THREE.Vector3());
+ const position=a.object.getWorldPosition(new THREE.Vector3()),rotation=a.object.getWorldQuaternion(new THREE.Quaternion());
+ const inverseParent=a.object.parent.getWorldQuaternion(new THREE.Quaternion()).invert();
+ const apply=t=>{const delta=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),angle*t);
+  const world=position.clone().sub(center).applyQuaternion(delta).add(center);
+  a.object.position.copy(a.object.parent.worldToLocal(world));a.object.quaternion.copy(inverseParent).multiply(delta).multiply(rotation);};
+ const result=placementGuard.transition(a.id,apply,Math.abs(angle)*box.getSize(new THREE.Vector3()).length());
+ status(result.blocked?'blocked':(dragEnabled?'helpDrag':'helpOrbit'));render();return result;
+}
 $('rotate-left').onclick=()=>rotate(Math.PI/12);$('rotate-right').onclick=()=>rotate(-Math.PI/12);
 $('drag').onclick=()=>{exitFlight();dragEnabled=!dragEnabled;$('drag').setAttribute('aria-pressed',String(dragEnabled));status(dragEnabled?'helpDrag':'helpOrbit');};
 $('fly').onclick=()=>{if(flight){exitFlight();return;}flight=true;dragEnabled=false;$('drag').setAttribute('aria-pressed','false');$('fly').setAttribute('aria-pressed','true');controls.enabled=false;sourceMode=false;resize();status('helpFly');viewport.focus();};
@@ -122,9 +153,7 @@ renderer.domElement.addEventListener('pointerdown',event=>{
 renderer.domElement.addEventListener('pointermove',event=>{
  if(look&&flight){const e=new THREE.Euler().setFromQuaternion(camera.quaternion,'YXZ');e.y-=(event.clientX-look.x)*.004;e.x=THREE.MathUtils.clamp(e.x-(event.clientY-look.y)*.004,-1.5,1.5);camera.quaternion.setFromEuler(e);look={x:event.clientX,y:event.clientY};return;}
  if(!dragging||event.pointerId!==dragging.pointer)return;hit(event);const point=raycaster.ray.intersectPlane(tablePlane,new THREE.Vector3());if(!point)return;point.sub(dragging.offset);
- const bounds=manifest.supportBounds;
- if(bounds){point.x=THREE.MathUtils.clamp(point.x,bounds.x[0],bounds.x[1]);point.z=THREE.MathUtils.clamp(point.z,bounds.z[0],bounds.z[1]);}
- selected.object.position.copy(selected.object.parent.worldToLocal(point));render();
+ moveAsset(selected.id,point);
 });
 function pointerEnd(event){
  const wasDragging=!!dragging;dragging=null;look=null;controls.enabled=!flight;
@@ -161,12 +190,17 @@ async function load(){
  if(new Uint8Array(data)[0]===31)data=await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
  const gltf=await new GLTFLoader().parseAsync(data,new URL('./',location.href).href);root=gltf.scene;scene.add(root);root.updateMatrixWorld(true);
  root.traverse(o=>{if(o.isLight)o.visible=false;if(!o.isMesh)return;o.castShadow=true;o.receiveShadow=true;for(const m of (Array.isArray(o.material)?o.material:[o.material])){if((m.transparent&&m.opacity<.5)||(m.transmission>.5))o.castShadow=false;for(const key of ['map','normalMap','roughnessMap','metalnessMap'])if(m[key])m[key].anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());}});
- for(const item of manifest.assets){const object=root.getObjectByName(item.node);if(!object)throw Error(`Missing asset node ${item.node}`);const a={...item,object,restPosition:object.position.clone(),restQuaternion:object.quaternion.clone(),joints:[]};object.userData.benchAsset=item.id;
+ const placementResponse=await fetch('./placement.json',{cache:'no-store'});if(!placementResponse.ok)throw Error('Placement configuration unavailable');placement=await placementResponse.json();
+ for(const item of manifest.assets){const object=root.getObjectByName(item.node);if(!object)throw Error(`Missing asset node ${item.node}`);
+  if(placement.offsets[item.id]){const position=object.getWorldPosition(new THREE.Vector3()).add(new THREE.Vector3(...placement.offsets[item.id]));object.position.copy(object.parent.worldToLocal(position));object.updateWorldMatrix(true,true);}
+  const a={...item,object,restPosition:object.position.clone(),restQuaternion:object.quaternion.clone(),joints:[]};object.userData.benchAsset=item.id;
   for(const joint of item.joints||[]){const o=root.getObjectByName(joint.node);if(!o)throw Error(`Missing joint node ${joint.node}`);a.joints.push({...joint,object:o,restPosition:o.position.clone(),restQuaternion:o.quaternion.clone(),value:joint.rest||0});}assets.set(item.id,a);
  }
+ placementGuard=new PlacementGuard(assets,root,manifest.supportBounds);
+ const placementIssues=placementGuard.audit();if(placementIssues.length)throw Error(`Unsafe initial layout: ${JSON.stringify(placementIssues)}`);
  $('object').replaceChildren(...[...assets.values()].map(a=>new Option(label(a.label),a.id)));$('object').disabled=false;$('reset-all').disabled=false;
  setCamera('source');select(assets.keys().next().value);selectionBox.visible=false;$('loading').hidden=true;window.__CAPTURE_READY__=true;
- window.benchAPI={scene,camera,renderer,controls,assets,manifest,select,setJoint,resetAll,setCamera,render,
+ window.benchAPI={scene,camera,renderer,controls,assets,manifest,placement,placementGuard,moveAsset,rotate,resetAsset,select,setJoint,resetAll,setCamera,render,
   pause:()=>{paused=true;},resume:()=>{paused=false;},clearSelection:()=>{selectionBox.visible=false;},
   getState:()=>({language:lang,camera:camera.position.toArray(),sourceMode,flight,assets:[...assets.values()].map(a=>({id:a.id,position:a.object.position.toArray(),quaternion:a.object.quaternion.toArray(),joints:a.joints.map(j=>({node:j.node,value:j.value}))}))})};
  status('helpOrbit');render();

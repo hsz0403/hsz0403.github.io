@@ -1,0 +1,17 @@
+{
+  "revision": "clearance-20261127",
+  "baseGeometry": "round08",
+  "units": "metres; world-space x, y, z",
+  "note": "Small layout corrections for the interactive viewer. These are clearance adjustments, not new source-video measurements. Original geometry and historical critic evidence are retained.",
+  "offsets": {
+    "cardboard_tray": [-0.055, 0, 0],
+    "left_orange_holder": [-0.10, 0, 0],
+    "disposable_tip_1": [0.27, 0, 0],
+    "disposable_tip_2": [0.28, 0, 0],
+    "disposable_tip_3": [0.28, 0, 0],
+    "disposable_tip_4": [0.155, 0, 0],
+    "green_empty_rack": [-0.020, 0, 0.010],
+    "low_pink_box_2": [-0.125, 0, 0.030],
+    "orange_rack": [-0.002, 0, 0]
+  }
+}

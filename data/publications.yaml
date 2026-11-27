@@ -13,9 +13,9 @@
   links:
     - label: Paper
       url: "https://arxiv.org/abs/2610.36592v2"
-    # Previous Project and Code URLs returned public 404 responses on 2026-11-27.
-    # Restore only after https://hsz0403.github.io/labworld/ and
-    # https://github.com/hsz0403/labworld become publicly accessible.
+    - label: Project
+      url: "https://hsz0403.github.io/labworld/"
+    # Research code remains private; only the project website is public.
 
 - year: 2026
   title: "GraphCast-Mamba: Learning Non-Markovian Corrections for Weather Forecasting"

@@ -1,0 +1,114 @@
+{
+  "renderer": "Actual browser WebGL screenshots",
+  "provenance": {
+    "round": "round08",
+    "placementRevision": "clearance-20261127",
+    "glRenderer": "ANGLE (NVIDIA Corporation, NVIDIA A100-PCIE-40GB/PCIe/SSE2, OpenGL ES 3.2)",
+    "lighting": [
+      {
+        "type": "HemisphereLight",
+        "intensity": 1.55
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 0.55
+      },
+      {
+        "type": "DirectionalLight",
+        "intensity": 0.6
+      }
+    ]
+  },
+  "errors": [],
+  "cameras": [
+    {
+      "requested": {
+        "name": "placement-source",
+        "preset": "source"
+      },
+      "actual": {
+        "position": [
+          6.938893903907228e-18,
+          1.1567175690240488,
+          0.21999999999999997
+        ],
+        "quaternion": [
+          -0.3359592967646888,
+          0.009568789837472585,
+          0.003413304090679138,
+          0.9418217127108542
+        ],
+        "fov": 50.87427560618683,
+        "aspect": 1.6
+      },
+      "file": "placement-source.webp"
+    },
+    {
+      "requested": {
+        "name": "placement-oblique",
+        "preset": "oblique"
+      },
+      "actual": {
+        "position": [
+          1.7499999999999998,
+          1.28,
+          1.5000000000000002
+        ],
+        "quaternion": [
+          -0.16345920082506882,
+          0.3429384549511977,
+          0.06073084319682155,
+          0.9230309152276094
+        ],
+        "fov": 42,
+        "aspect": 1.6
+      },
+      "file": "placement-oblique.webp"
+    },
+    {
+      "requested": {
+        "name": "placement-top",
+        "preset": "top"
+      },
+      "actual": {
+        "position": [
+          0.14,
+          1.42,
+          -0.19999999999999996
+        ],
+        "quaternion": [
+          -0.5781848147564729,
+          0,
+          0,
+          0.8159058278900961
+        ],
+        "fov": 43,
+        "aspect": 1.6
+      },
+      "file": "placement-top.webp"
+    },
+    {
+      "requested": {
+        "name": "placement-reverse",
+        "preset": "opposite_side"
+      },
+      "actual": {
+        "position": [
+          -1.65,
+          1.02,
+          0.6499999999999998
+        ],
+        "quaternion": [
+          -0.14878581310005753,
+          -0.4421995360270118,
+          -0.07465163398805205,
+          0.8813339240608885
+        ],
+        "fov": 48,
+        "aspect": 1.6
+      },
+      "file": "placement-reverse.webp"
+    }
+  ],
+  "imageEncoding": "Native browser screenshots exported to WebP at quality 94 for web delivery."
+}

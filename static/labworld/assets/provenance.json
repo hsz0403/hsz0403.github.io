@@ -89,8 +89,44 @@
     {
       "path": "bench/bench.glb",
       "source": "Pipetting success-107; paper bench visual-review round08",
-      "description": "Separate interactive reconstruction of the initial tabletop layout. No people, hands or robot arms. Movement and lid controls are illustrative, not a validated physics simulator.",
+      "description": "Separate interactive reconstruction of the initial tabletop layout. No people, hands or robot arms. Movement and lid controls are illustrative, not a validated physics simulator. Interactive placement corrections are recorded separately in bench/placement.json.",
       "sha256": "8c29070f51a82e06fe9556525f6228736171e87cb612308227af91d1ace90c2f"
+    },
+    {
+      "path": "assets/bench-preview.webp",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "284147edf7db209ed89fe384c6bcc7e86eb103d56aa48d796ca416a35148a579"
+    },
+    {
+      "path": "bench/placement.json",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "ba9f6114e8b243aa0d22a883243ed261d58eebe7dd6113629509f0eb50307335"
+    },
+    {
+      "path": "bench/evidence/placement-clearance/placement-source.webp",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "284147edf7db209ed89fe384c6bcc7e86eb103d56aa48d796ca416a35148a579"
+    },
+    {
+      "path": "bench/evidence/placement-clearance/placement-oblique.webp",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "3ab03f13bab807828fc41ad791e82b2df8738fb736eed3073aeeb43e89599211"
+    },
+    {
+      "path": "bench/evidence/placement-clearance/placement-top.webp",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "67c45c4f8e2877b14894803395d97d03e3cd1821e43184b0c86698e3ad431a9f"
+    },
+    {
+      "path": "bench/evidence/placement-clearance/placement-reverse.webp",
+      "source": "Paper bench round08 geometry with clearance-20261127 placement corrections",
+      "description": "Actual browser GPU render or explicit placement configuration. Contact clearance adjustments are not new source-video measurements.",
+      "sha256": "52e8b0f15fdf0fadf10942a244443470077ef5e7256d0565a66a5051748b721e"
     }
   ]
 }
