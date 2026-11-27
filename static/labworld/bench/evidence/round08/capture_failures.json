@@ -1,0 +1,9 @@
+[
+  {
+    "stage": "first main camera capture",
+    "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8898/labworld/bench/?lang=en",
+    "modelScreenshotProduced": false,
+    "classification": "preview service unavailable, not a model defect",
+    "resolution": "parent restored persistent loopback preview; retry succeeded"
+  }
+]

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LabWorld reconstructs interactive 4D laboratory worlds from monocular video. Read the paper, explore its reconstructed pipetting bench, and compare the scene with video observations.">
+  <meta name="theme-color" content="#fafafa">
+  <meta property="og:title" content="LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation">
+  <meta property="og:description" content="From laboratory videos to editable worlds. Paper, visual demonstrations, and an interactive reconstruction of the pipetting bench.">
+  <link rel="canonical" href="https://hsz0403.github.io/labworld/">
+  <meta property="og:url" content="https://hsz0403.github.io/labworld/">
+  <meta property="og:image" content="https://hsz0403.github.io/labworld/assets/bench-preview.webp">
+  <title>LabWorld — Interactive 4D Worlds for Scientific Experimentation</title>
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="preview-strip.css">
+  <link rel="preload" href="assets/fonts/manrope-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="research-style.css?v=20261029">
+  <link rel="stylesheet" href="hero-network.css?v=20261029">
+  <link rel="stylesheet" href="bench-section.css?v=20261127">
+  <link rel="stylesheet" href="project-page.css?v=20261127">
+  <script src="hero-network.js?v=20261029" defer></script>
+  <script src="site-config.js" defer></script>
+  <script src="site.js?v=20261127-dataset" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navigation" aria-label="Project navigation">
+  <a class="wordmark" href="#top"><img src="assets/logo.webp" width="28" height="28" alt="">LabWorld</a>
+  <div><a href="#paper">Paper</a><a href="#demos">Demos</a><a href="#lab">Interactive bench</a><a href="#comparison">Comparisons</a></div>
+</nav>
+<main id="main">
+  <section class="preview-strip paper-bench-strip" id="top" aria-label="LabWorld reconstruction demonstrations">
+    <div class="preview-heading"><p class="eyebrow">FROM VIDEO TO AN INTERACTIVE WORLD</p><button id="preview-toggle" type="button" aria-pressed="true" hidden>Pause previews</button></div>
+    <div class="preview-grid">
+      <figure>
+        <div class="preview-frame"><video class="preview-video" id="preview-reconstruction" controls muted loop playsinline preload="none" poster="assets/pipetting-105-preview.webp" aria-label="Reconstructed pipetting replay, episode 105"><source src="assets/pipetting-105-preview.mp4" type="video/mp4"><a href="assets/pipetting-105-preview.mp4">Watch pipetting replay</a></video></div>
+        <figcaption><span class="preview-kind">PIPETTING</span><strong>Recover object motion</strong><p>A laboratory procedure, replayed in 3D.</p><a href="#demos" data-demo-link="pipetting-105">Compare with the source video</a></figcaption>
+      </figure>
+      <figure>
+        <div class="preview-frame"><video class="preview-video" id="preview-vortexing" controls muted loop playsinline preload="none" poster="assets/vortexing-26-preview.webp" aria-label="Reconstructed vortexing replay, episode 26"><source src="assets/vortexing-26-preview.mp4" type="video/mp4"><a href="assets/vortexing-26-preview.mp4">Watch vortexing replay</a></video></div>
+        <figcaption><span class="preview-kind">VORTEXING</span><strong>Reconstruct an interaction</strong><p>Follow a tube from its rack to the mixer.</p><a href="#demos" data-demo-link="vortexing-26">Compare with the source video</a></figcaption>
+      </figure>
+      <figure>
+        <div class="preview-frame bench-preview-frame"><a href="#lab" aria-label="Explore the reconstructed paper bench"><img src="assets/bench-preview.webp" alt="Reconstructed gray pipetting bench, with equipment and labware but no people or robot arms."></a></div>
+        <figcaption><span class="preview-kind">INTERACTIVE BENCH</span><strong>Step into the experiment</strong><p>Explore the layout and reposition labware.</p><a href="#lab">Open the interactive bench</a></figcaption>
+      </figure>
+    </div>
+    <p class="preview-note">Reconstructions of sequences from the paper's laboratory dataset. View the original observations alongside the replays below.</p>
+  </section>
+  <header class="hero wrap" id="paper-title">
+    <div class="hero-intro">
+    <canvas id="hero-network" aria-hidden="true"></canvas>
+    <p class="eyebrow">From laboratory videos to editable worlds</p>
+    <h1><span class="title-brand"><img src="assets/logo.webp" width="66" height="66" alt="">LabWorld</span><span class="title-sub">Learning Interactive 4D Worlds<br class="desktop-break"> for Scientific Experimentation</span></h1>
+    <div class="authors" aria-label="Authors">
+      <span>Suozhi Huang<sup>1,*</sup></span><span>Kelsey Fu<sup>1,*</sup></span><span>Binxu Li<sup>1</sup></span><span>Luna Lyu<sup>2</sup></span><span>Lezhi Tan<sup>2</sup></span><span>Kaize Wu<sup>3</sup></span><span>Wenbo Lu<sup>4</sup></span><span>David Smerkous<sup>5</sup></span><span>Jiahan Li<sup>4</sup></span><span>Siqi Zhu<sup>6</sup></span><span>Zhizhou Sha<sup>7</sup></span><span>Jiacheng Guo<sup>1</sup></span><span>Zhixuan Liang<sup>1</sup></span><span>Shilong Liu<sup>1</sup></span><span>Le Cong<sup>2</sup></span><span>Mengdi Wang<sup>1</sup></span>
+    </div>
+    <div class="affiliations"><span><sup>1</sup> Princeton University</span><span><sup>2</sup> Stanford University</span><span><sup>3</sup> University of Chicago</span><span><sup>4</sup> New York University</span><span><sup>5</sup> Oregon State University</span><span><sup>6</sup> University of Illinois at Urbana-Champaign</span><span><sup>7</sup> University of Texas at Austin</span></div>
+    <p class="equal">* Equal contribution</p>
+    <div class="paper-links" aria-label="Paper resources">
+      <a class="pill" href="assets/LabWorld.pdf" target="_blank" rel="noopener">Paper PDF</a>
+      <a class="pill" id="arxiv-link" href="https://arxiv.org/abs/2610.36592" target="_blank" rel="noopener">arXiv</a>
+      <a class="pill" id="code-link" href="https://github.com/hsz0403/labworld" target="_blank" rel="noopener" title="Repository access is currently limited to collaborators">Code (private)</a>
+      <a class="pill primary" href="#lab">Interactive bench</a>
+    </div>
+    </div>
+    <figure class="teaser"><a href="assets/figure1.webp" target="_blank" rel="noopener" aria-label="Open paper overview figure at full resolution"><img src="assets/figure1.webp" alt="LabWorld overview, from video observations to an interactive reconstructed laboratory world." fetchpriority="high"></a><figcaption>Recover reusable assets, scene geometry, object motion, and procedure events from monocular laboratory video.</figcaption></figure>
+  </header>
+
+  <section class="section narrow" id="paper" aria-labelledby="abstract-title">
+    <p class="eyebrow">THE PAPER</p><h2 id="abstract-title">Abstract</h2>
+    <p class="abstract">Autonomous scientific agents must not only reason about experiments but also interact with the physical environments in which they are executed. Existing laboratory simulators typically rely on manually constructed assets and predefined procedures, while laboratory videos capture real equipment, layouts, and interactions but leave this information implicit in pixels. We introduce <strong>LabWorld</strong>, an agent-driven Real2Sim framework for reconstructing interactive 4D laboratory worlds from monocular RGB video. LabWorld recovers reusable 3D assets, a metric scene, time-varying object states, and procedure events. Multi-frame observations provide complementary evidence for asset and scene reconstruction, while motion reconstruction combines visual and geometric observations with event constraints encoding the spatial and temporal requirements of laboratory interactions. We evaluate LabWorld on real pipetting and vortexing videos collected in our laboratory against general-purpose agentic and dedicated reconstruction baselines. For pipetting, LabWorld achieves a mean Mask IoU of 0.501, exceeding the strongest baseline by 0.033. For vortexing, it achieves a mean Tube-Length-Normalized PCK-AUC of 0.638, exceeding the strongest baseline by 0.035. On five pipetting videos, event-conditioned reconstruction increases the fraction of modeled physical constraints satisfied from 14.3% (5/35) to 100% (35/35). The resulting worlds expose geometry, motion, articulation, and events as explicit, editable state for replay, inspection, and future embodied scientific systems.</p>
+  </section>
+
+  <section class="section wrap" id="demos" aria-labelledby="demos-title">
+    <p class="eyebrow">VIDEO → WORLD</p><h2 id="demos-title">Reconstruct. Inspect. Replay.</h2>
+    <p class="intro">Visual evidence becomes an explicit scene with reusable objects and time-varying state.</p>
+    <div class="demo-selector" role="group" aria-label="Choose a dataset reconstruction">
+      <button type="button" data-demo="pipetting-105" aria-pressed="true" aria-controls="reconstruction-video">Pipetting · 105</button>
+      <button type="button" data-demo="pipetting-108" aria-pressed="false" aria-controls="reconstruction-video">Pipetting · 108</button>
+      <button type="button" data-demo="vortexing-26" aria-pressed="false" aria-controls="reconstruction-video">Vortexing · 26</button>
+    </div>
+    <figure class="video-figure">
+      <div class="comparison-labels" aria-hidden="true"><span>Video observation</span><span>Reconstructed replay</span></div>
+      <video id="reconstruction-video" controls playsinline preload="none" poster="assets/pipetting-105-poster.webp" aria-label="Pipetting 105 comparison, source video on the left and reconstruction on the right"><source src="assets/pipetting-105-comparison.mp4" type="video/mp4"><a id="demo-download" href="assets/pipetting-105-comparison.mp4">Download the comparison video</a></video>
+      <figcaption id="demo-caption" aria-live="polite"><strong>Pipetting · episode 105.</strong> Source observation on the left, reconstructed replay on the right. Inspect the pipette's movement relative to the labware.</figcaption>
+    </figure>
+    <p class="demo-context">These qualitative replays use the paper's pipetting and vortexing dataset. The interactive bench below is a separate reconstruction of episode 107's initial layout. Experimental results and evaluation protocols are reported in the <a href="assets/LabWorld.pdf">paper</a>.</p>
+    <h3>From observations to event-conditioned motion</h3>
+    <figure class="paper-figure"><a href="assets/figure2.webp" target="_blank" rel="noopener"><img src="assets/figure2.webp" loading="lazy" alt="LabWorld pipeline showing video observations, asset and scene reconstruction, and event-constrained motion reconstruction."></a><figcaption>Video observations provide geometry and appearance. Procedure events constrain the spatial and temporal structure of reconstructed interactions.</figcaption></figure>
+    <details class="more-results"><summary>View qualitative reconstruction examples from the paper</summary><figure><a href="assets/figure3.webp" target="_blank" rel="noopener"><img src="assets/figure3.webp" loading="lazy" alt="Qualitative examples of source videos and LabWorld reconstructions from the paper."></a><figcaption>Qualitative examples reproduced from the paper. See the PDF for experimental protocols and evaluation details.</figcaption></figure></details>
+  </section>
+
+  <div class="demo-band">
+  <section class="section wrap" id="lab" aria-labelledby="lab-title">
+    <p class="eyebrow">THE PAPER'S EXPERIMENTAL SCENE</p><h2 id="lab-title">Explore the pipetting bench</h2>
+    <p class="intro">Inspect the gray laboratory bench, from the pipettes and tip boxes to the beaker and tube racks. People, hands, and robot arms are omitted from this interactive scene.</p>
+    <div class="lab-stage" id="lab-stage">
+      <div class="lab-cover" id="lab-cover"><img src="assets/bench-preview.webp" alt="Preview of the paper's gray pipetting bench without people, hands, or robot arms." loading="lazy"><div class="lab-launch"><button class="launch-button" id="load-lab" type="button"><span aria-hidden="true">▶</span> Launch interactive bench</button><p>3D assets load on request · Desktop recommended</p><a href="bench/" target="_blank" rel="noopener">Open in a separate tab</a></div></div>
+    </div>
+    <div class="viewer-tools"><span id="lab-status" role="status">The model is not loaded until you choose to launch it.</span><div><button id="unload-lab" type="button" hidden>Close viewer</button><a href="bench/" target="_blank" rel="noopener">Full-window viewer</a></div></div>
+    <div class="interaction-guide"><div><b>Navigate</b><p>Explore the bench from the source viewpoint and additional inspection angles.</p></div><div><b>Inspect</b><p>Select the supported labware and use the viewer's controls to inspect or reposition it.</p></div><div><b>Review</b><p>Follow the <a href="bench/review.html">construction and critic review rounds</a>, with reference images, corrections, and remaining differences.</p></div></div>
+    <p class="scope-note">This interactive reconstruction is under visual review. Occluded geometry and the back of the bench are not fully established by the source video. Available controls are demonstrations, not a validated simulation of instrument operation.</p>
+  </section>
+  </div>
+
+  <section class="section wrap" id="comparison" aria-labelledby="comparison-title">
+    <p class="eyebrow">PIPETTING 107 · INITIAL LAYOUT</p><h2 id="comparison-title">Compare the scene with its source</h2>
+    <p class="intro">Check the equipment layout against the source video, then inspect the reconstruction from another angle.</p>
+    <div class="compare-pair bench-compare" id="compare-pair">
+      <figure><a href="bench/evidence/source-0s.jpg" target="_blank" rel="noopener"><img src="bench/evidence/source-0s.jpg" loading="lazy" alt="Source pipetting video at 0 seconds, showing the initial bench layout with all three pipettes resting on the tabletop."></a><figcaption><strong>Source video · 0.00 s</strong><br>The initial layout, with all three pipettes resting on the tabletop.</figcaption></figure>
+      <figure><a href="bench/evidence/render-source.webp" target="_blank" rel="noopener"><img src="bench/evidence/render-source.webp" loading="lazy" alt="Reconstructed pipetting bench from its source-oriented camera, with people and robot arms omitted."></a><figcaption><strong>Reconstructed initial layout</strong><br>Source-oriented inspection view. People, hands, and robot arms are omitted.</figcaption></figure>
+    </div>
+    <details class="more-results bench-extra-view"><summary>Inspect an additional reconstruction viewpoint</summary><figure><a href="bench/evidence/render-oblique.webp" target="_blank" rel="noopener"><img src="bench/evidence/render-oblique.webp" loading="lazy" alt="Oblique inspection view of the reconstructed pipetting bench."></a><figcaption>A complementary view of the same bench. This is an inspection angle, not a matched source-video camera.</figcaption></figure></details>
+    <p class="comparison-note">This comparison concerns the initial static layout at 0.00 s, not the completion of an interaction event. The images document the reconstruction and review process, rather than a quantitative evaluation or a claim of exact geometric recovery. The latest review identifies which differences remain unresolved.</p>
+    <div class="comparison-downloads"><a href="bench/evidence/source-0s.jpg" target="_blank" rel="noopener">Open source frame</a><a href="bench/evidence/render-source.webp" target="_blank" rel="noopener">Open reconstructed view</a><a href="bench/review.html">Construction and critic review</a></div>
+  </section>
+
+  <section class="section narrow citation" id="citation" aria-labelledby="citation-title"><div class="citation-heading"><h2 id="citation-title">Citation</h2><button id="copy-citation" type="button">Copy BibTeX</button></div><p class="muted"><a href="https://arxiv.org/abs/2610.36592" target="_blank" rel="noopener">arXiv:2610.36592 [cs.CV]</a></p><pre><code id="bibtex">@misc{huang2026labworld,
+  title = {LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation},
+  author = {Suozhi Huang and Kelsey Fu and Binxu Li and Luna Lyu and Lezhi Tan and Kaize Wu and Wenbo Lu and David Smerkous and Jiahan Li and Siqi Zhu and Zhizhou Sha and Jiacheng Guo and Zhixuan Liang and Shilong Liu and Le Cong and Mengdi Wang},
+  year = {2026},
+  eprint = {2610.36592},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2610.36592}
+}</code></pre><p id="copy-status" role="status" class="muted"></p></section>
+</main>
+<footer><span>LabWorld</span><p>Learning Interactive 4D Worlds for Scientific Experimentation</p><p><a href="LICENSE.txt">Code: MIT</a> · <a href="licensing.txt">Media and asset licensing</a></p><a href="#top">Back to top</a></footer>
+</body>
+</html>

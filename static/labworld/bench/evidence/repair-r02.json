@@ -1,0 +1,81 @@
+{
+  "fromRound": "round01",
+  "toRound": "round02",
+  "repairs": [
+    {
+      "issue": "R00-005",
+      "change": "Restored R00 solid round-hole rack; rotated about its own center by 180 degrees so the original two white-tube rows face rearward. Removed R01 square-grid and overlong white tubes."
+    },
+    {
+      "issues": [
+        "R00-001",
+        "R00-003",
+        "R00-006"
+      ],
+      "change": "Jointly adjusted green empty rack, orange carrier and clear box; lowered green open rack. The bounding rectangles and open lid are now separated rather than intersecting."
+    },
+    {
+      "issue": "R00-007",
+      "change": "Reduced white divider from 210 mm to 145 mm approximate height to match source silhouette relative to beaker."
+    },
+    {
+      "issue": "R00-009",
+      "change": "Routed the white adapter lead into the hidden rear tabletop gap instead of through the pink-box lid. Its exact termination is explicitly unknown."
+    },
+    {
+      "issue": "R00-006",
+      "change": "Corrected tube cap end normals so caps have flat circular tops; adjusted overbright cyan/orange material colors."
+    },
+    {
+      "issue": "R00-010",
+      "change": "Removed floating blue plane. Blue LCD color is written only into dark texels actually sampled by dense camera rays in the visible LCD region, respecting disjoint UV islands. No added display surface.",
+      "surfaceRaySamples": 1429,
+      "sourcePolygon960": [
+        [
+          171,
+          415.5
+        ],
+        [
+          205,
+          429
+        ],
+        [
+          204,
+          434
+        ],
+        [
+          170,
+          420
+        ]
+      ],
+      "editedTexels": 5785
+    },
+    {
+      "issue": "R00-011",
+      "change": "Removed unvalidated floating dark pipette button. Correct complete pipette variants remain open."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        -0.0011588335037231445,
+        0.042001888155937195,
+        0.10202407836914062
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ],
+      "aabbIntersect": false
+    }
+  ],
+  "closure": "Independent critic required; unresolved detail items remain open."
+}

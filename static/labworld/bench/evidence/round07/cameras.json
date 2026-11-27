@@ -1,0 +1,202 @@
+[
+  {
+    "name": "source",
+    "preset": "source"
+  },
+  {
+    "name": "central_close",
+    "position": [
+      0.36,
+      0.58,
+      -0.13
+    ],
+    "target": [
+      0.1,
+      0.035,
+      -0.72
+    ],
+    "fov": 48
+  },
+  {
+    "name": "fresh_right_top",
+    "position": [
+      0.42,
+      0.85,
+      -0.5
+    ],
+    "target": [
+      0.43,
+      0.03,
+      -0.74
+    ],
+    "fov": 45
+  },
+  {
+    "name": "r02_heater_front",
+    "position": [
+      -0.58,
+      0.22,
+      -0.34
+    ],
+    "target": [
+      -0.58,
+      0.07,
+      -0.7
+    ],
+    "fov": 38
+  },
+  {
+    "name": "r03_heater_right",
+    "position": [
+      -0.28,
+      0.23,
+      -0.45
+    ],
+    "target": [
+      -0.59,
+      0.08,
+      -0.73
+    ],
+    "fov": 44
+  },
+  {
+    "name": "r03_shelf_close",
+    "position": [
+      0.16,
+      1.04,
+      -0.21
+    ],
+    "target": [
+      -0.1,
+      0.91,
+      -1.02
+    ],
+    "fov": 58
+  },
+  {
+    "name": "r05_keyboard_top",
+    "position": [
+      1.05,
+      0.62,
+      -0.45
+    ],
+    "target": [
+      0.73,
+      0.07,
+      -0.8
+    ],
+    "fov": 46
+  },
+  {
+    "name": "r05_pink_rear_gap",
+    "position": [
+      0.26,
+      0.25,
+      -1
+    ],
+    "target": [
+      0.43,
+      0.03,
+      -0.82
+    ],
+    "fov": 42
+  },
+  {
+    "name": "r06_heater_left_low",
+    "position": [
+      -0.88,
+      0.14,
+      -0.5
+    ],
+    "target": [
+      -0.58,
+      0.065,
+      -0.74
+    ],
+    "fov": 50
+  },
+  {
+    "name": "r06_pipette_profile",
+    "position": [
+      0.43,
+      0.11,
+      -0.32
+    ],
+    "target": [
+      0.24,
+      0.025,
+      -0.59
+    ],
+    "fov": 47
+  },
+  {
+    "name": "r06_wall_front",
+    "position": [
+      -0.1,
+      0.58,
+      -0.48
+    ],
+    "target": [
+      0,
+      0.48,
+      -1.04
+    ],
+    "fov": 65
+  },
+  {
+    "name": "r07_rack_low_side",
+    "position": [
+      0.66,
+      0.13,
+      -0.57
+    ],
+    "target": [
+      0.48,
+      0.075,
+      -0.77
+    ],
+    "fov": 46
+  },
+  {
+    "name": "r07_central_rear_side",
+    "position": [
+      -0.05,
+      0.15,
+      -0.95
+    ],
+    "target": [
+      0.15,
+      0.04,
+      -0.64
+    ],
+    "fov": 48
+  },
+  {
+    "name": "r07_table_low_cross",
+    "position": [
+      -0.17,
+      0.09,
+      -0.48
+    ],
+    "target": [
+      0.36,
+      0.045,
+      -0.71
+    ],
+    "fov": 52
+  },
+  {
+    "name": "r07_rack_front_low",
+    "position": [
+      0.28,
+      0.12,
+      -0.57
+    ],
+    "target": [
+      0.48,
+      0.065,
+      -0.77
+    ],
+    "fov": 52
+  }
+]

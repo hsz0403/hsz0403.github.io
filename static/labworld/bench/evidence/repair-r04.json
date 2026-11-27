@@ -1,0 +1,113 @@
+{
+  "fromRound": "round03",
+  "toRound": "round04",
+  "sourceReference": "reference/source_000.png",
+  "repairs": [
+    {
+      "issues": [
+        "R00-008",
+        "R03-003"
+      ],
+      "change": "Replaced the remaining rough opaque CenterPinkTipBox with a clean thin shell, low regular perforated pink insert and thin transparent lid. Positioned behind the green rack, ahead of the second pink box; all pairwise evaluated bounds are checked."
+    },
+    {
+      "issue": "R00-001",
+      "change": "Replaced the open-beam sides with four broad molded plastic panels and real small lower rectangular slots. Retained open top compartments and separated rest layout."
+    },
+    {
+      "issues": [
+        "R00-005",
+        "R02-001",
+        "R03-001"
+      ],
+      "change": "Lowered white-tube exposed sleeves from roughly9mm to3.5mm, kept circular open rims, and added small connected thin flip-cap/hinge shapes. Fixed tiny corner gaps between round-well cells by exact rectangular perimeter mapping. Cap angles and hidden tube lengths remain illustrative."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "tipbox_pink",
+      "b": "low_pink_box_2",
+      "overlapAxesMetres": [
+        0.09542804956436157,
+        0.03490000218153,
+        -0.002917349338531494
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "green_empty_rack",
+      "overlapAxesMetres": [
+        0.1029999852180481,
+        0.03400000184774399,
+        -0.010624051094055176
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        -0.05627277493476868,
+        0.033400002866983414,
+        -0.03261208534240723
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "low_pink_box_2",
+      "b": "green_empty_rack",
+      "overlapAxesMetres": [
+        0.10799998044967651,
+        0.03400000184774399,
+        -0.08144140243530273
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "low_pink_box_2",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        -0.043700844049453735,
+        0.036400001496076584,
+        -0.10342943668365479
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        -0.011081963777542114,
+        0.0325000025331974,
+        0.10104703903198242
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ],
+      "aabbIntersect": false
+    }
+  ],
+  "tabletopSupportChecks": [
+    {
+      "asset": "tipbox_pink",
+      "lowestEvaluatedZ": 0.0
+    },
+    {
+      "asset": "green_rack",
+      "lowestEvaluatedZ": 0.0
+    },
+    {
+      "asset": "green_empty_rack",
+      "lowestEvaluatedZ": 0.0
+    }
+  ],
+  "closure": "Executed repairs only. Independent critic must judge visual improvement."
+}

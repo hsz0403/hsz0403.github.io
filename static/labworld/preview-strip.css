@@ -1,0 +1,22 @@
+/* Demo-first introduction; the existing paper and viewer layout remain intact. */
+.preview-strip{width:min(1440px,calc(100% - 48px));margin:30px auto 0;padding-bottom:28px;border-bottom:1px solid var(--line);scroll-margin-top:80px}
+.preview-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.preview-heading .eyebrow{margin:0;font-size:10px;letter-spacing:1.6px}
+.preview-heading button{border:1px solid var(--line);background:white;border-radius:20px;padding:5px 13px;color:var(--body);font-size:12px;min-height:36px;white-space:nowrap}
+.preview-heading button:hover{border-color:var(--blue);color:var(--blue)}
+.preview-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:18px;align-items:start}
+.preview-grid figure{min-width:0}
+.preview-frame{height:clamp(190px,18vw,260px);background:#15232d;border-radius:6px;overflow:hidden}
+.preview-frame video{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.preview-grid figcaption{margin-top:15px;font-size:13px;line-height:1.6}
+.preview-kind{display:block;font-size:9px;letter-spacing:1.3px;color:var(--muted);margin-bottom:5px}
+.preview-grid strong{display:block;font-size:18px;line-height:1.3;letter-spacing:-.25px;color:var(--ink);font-weight:650}
+.preview-grid p{margin:6px 0 5px}
+.preview-grid figcaption>a{font-size:12px}
+.preview-note{font-size:11px;color:var(--muted);line-height:1.7;margin:20px 0 0;max-width:1000px}
+.hero{padding-top:46px}
+/* An explicit width prevents the existing viewer's minimum height from widening narrow screens. */
+.lab-stage{width:100%;max-width:100%}
+@media(min-width:1600px){.preview-strip{margin-top:38px}.preview-frame{height:280px}}
+@media(max-width:1000px){.preview-grid{gap:12px;grid-template-columns:1.2fr 1fr 1fr}.preview-frame{height:180px}.preview-grid strong{font-size:16px}.preview-grid figcaption{font-size:12px}.preview-kind{font-size:8px;letter-spacing:.8px}}
+@media(max-width:700px){.preview-strip{width:calc(100% - 32px);margin-top:22px;padding-bottom:24px}.preview-heading .eyebrow{font-size:8px;letter-spacing:1px}.preview-heading button{font-size:11px;padding:4px 10px}.preview-grid{grid-template-columns:1fr;gap:26px}.preview-frame{height:auto;aspect-ratio:16/9}.preview-grid figure:first-child .preview-frame{aspect-ratio:16/5}.preview-grid figcaption{margin-top:11px}.preview-grid strong{font-size:18px}.preview-kind{font-size:9px}.preview-note{margin-top:22px;font-size:10px}.hero{padding-top:34px}}

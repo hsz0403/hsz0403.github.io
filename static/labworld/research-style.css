@@ -1,0 +1,227 @@
+/* Research-page typography and spacing, inspired by FrontierPhysics.
+   Authored for LabWorld; no reference-site code or branding is reused. */
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("assets/fonts/manrope-latin-variable.woff2") format("woff2");
+}
+
+:root {
+  --ink: #18191b;
+  --body: #42464b;
+  --muted: #686e76;
+  --blue: #285f78;
+  --line: #e2e4e7;
+  --soft: #f2f4f5;
+  --width: 1120px;
+  font-family: Manrope, "Helvetica Neue", Arial, sans-serif;
+  font-optical-sizing: auto;
+}
+
+body { background: #fafafa; font-size: 16px; line-height: 1.8; }
+a { text-underline-offset: 4px; }
+button, a { touch-action: manipulation; }
+.wrap { width: min(var(--width), calc(100% - 64px)); }
+.narrow { width: min(780px, calc(100% - 64px)); }
+
+.navigation {
+  width: min(1120px, calc(100% - 48px));
+  min-height: 54px;
+  margin: 18px auto 0;
+  padding: 10px 23px;
+  top: 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fafafaf2;
+  box-shadow: 0 2px 12px #11182703;
+}
+.wordmark { gap: 9px; font-size: 17px; font-weight: 700; letter-spacing: -.5px; }
+.wordmark img { width: 26px; height: 26px; }
+.navigation > div { gap: 30px; font-size: 13px; }
+.navigation > div a { color: #60646b; font-weight: 500; }
+.navigation > div a:hover { color: var(--ink); }
+
+.preview-strip {
+  width: min(1280px, calc(100% - 64px));
+  margin: 44px auto 0;
+  padding-bottom: 32px;
+}
+.preview-heading { margin-bottom: 19px; }
+.preview-heading .eyebrow { font-size: 10px; letter-spacing: 1.5px; color: #626973; font-weight: 600; }
+.preview-heading button {
+  min-height: 38px;
+  padding: 7px 16px;
+  font-weight: 500;
+  background: transparent;
+  color: #50565e;
+}
+.preview-grid { gap: 22px; }
+.preview-frame { height: clamp(190px, 17vw, 240px); border: 1px solid #171a2210; border-radius: 12px; }
+.preview-grid figcaption { margin-top: 18px; font-size: 13px; }
+.preview-kind { font-size: 9px; letter-spacing: 1.15px; color: #71757e; font-weight: 500; margin-bottom: 7px; }
+.preview-grid strong { font-size: 18px; font-weight: 600; letter-spacing: -.55px; line-height: 1.4; }
+.preview-grid p { margin: 6px 0 9px; }
+.preview-grid figcaption > a { font-size: 12px; font-weight: 500; }
+.preview-note { color: #666d75; margin-top: 25px; font-size: 11px; line-height: 1.75; }
+
+.hero { padding-top: 68px; }
+.hero-intro > .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #cbdce3;
+  border-radius: 999px;
+  background: #eef4f6;
+  padding: 5px 15px;
+  margin-bottom: 24px;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #355361;
+  font-weight: 500;
+}
+.hero-intro > .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #377c8a; flex: 0 0 auto; }
+.hero h1 { margin: 0 auto 32px; max-width: 1000px; line-height: 1.2; letter-spacing: -1.65px; }
+.title-brand { font-size: 50px; font-weight: 650; gap: 12px; margin-bottom: 14px; }
+.title-brand img { width: 52px; height: 52px; }
+.title-sub { font-size: clamp(34px, 3.4vw, 48px); font-weight: 500; line-height: 1.23; letter-spacing: -1.7px; }
+.authors { max-width: 960px; color: #3d454d; font-size: 15px; line-height: 1.9; column-gap: 20px; row-gap: 3px; margin-bottom: 18px; }
+.authors sup { color: #5d7583; }
+.affiliations { max-width: 930px; font-size: 12px; color: #686e76; column-gap: 20px; row-gap: 4px; line-height: 1.8; }
+.equal { margin: 16px 0 28px; font-size: 11px; }
+.paper-links { gap: 12px; }
+.pill {
+  justify-content: center;
+  min-height: 44px;
+  padding: 9px 23px;
+  border: 1px solid #dedfe2;
+  background: #f7f7f8;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+}
+.paper-links > .pill:first-child { background: #1c1c1f; border-color: #1c1c1f; color: white; }
+.pill.primary { background: #edf3f5; color: #264f61; border-color: #cbdce3; }
+.pill:hover { background: #e9edef; color: var(--ink); }
+.paper-links > .pill:first-child:hover { background: #36363b; color: white; }
+.teaser { margin-top: 58px; padding-bottom: 44px; }
+.teaser > a, .paper-figure > a {
+  display: block;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+  overflow: hidden;
+}
+.teaser figcaption { max-width: 740px; font-size: 16px; line-height: 1.8; margin-top: 22px; color: #555c64; }
+
+.section { padding-block: 80px; }
+.eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 1.65px; color: #63717c; margin-bottom: 13px; }
+h2 { font-size: 30px; line-height: 1.3; font-weight: 600; letter-spacing: -.85px; margin-bottom: 20px; }
+h3 { font-size: 24px; line-height: 1.4; font-weight: 600; letter-spacing: -.6px; margin: 54px 0 24px; }
+.intro { font-size: 16px; line-height: 1.85; margin-bottom: 32px; max-width: 760px; }
+.abstract { font-size: 16px; line-height: 1.95; text-align: left; color: #42464b; }
+.abstract strong { font-weight: 650; }
+figcaption { font-size: 14px; line-height: 1.8; }
+.video-figure video { border-radius: 12px; }
+.video-figure { padding-bottom: 34px; }
+.more-results { border-radius: 0; padding-block: 20px; font-size: 14px; }
+.more-results summary { color: #4c5c65; font-weight: 500; }
+.demo-band { background: #f2f4f5; border-color: #e2e5e7; }
+.lab-stage { border-radius: 16px; border: 1px solid #dde3e7; }
+.launch-button { box-shadow: 0 3px 15px #00000012; font-size: 15px; font-weight: 600; }
+.interaction-guide { gap: 38px; margin-top: 38px; }
+.interaction-guide b { font-size: 14px; font-weight: 600; }
+.interaction-guide p { font-size: 13px; line-height: 1.85; }
+.scope-note { font-size: 12px; line-height: 1.85; }
+.viewer-tools { font-size: 12px; line-height: 1.8; }
+.comparison-toolbar { margin-top: 32px; }
+.view-tabs { gap: 6px; }
+.view-tabs button { border-radius: 10px; font-size: 13px; font-weight: 600; padding: 9px 14px; }
+.view-tabs button span { font-size: 11px; font-weight: 400; margin-top: 2px; }
+.view-tabs button[aria-pressed=true] { background: #e9f0f3; border-color: #cfdee5; color: #28546b; }
+.mode-tabs { padding: 3px; background: #f0f1f3; border-radius: 999px; border-color: #e2e4e7; gap: 2px; }
+.mode-tabs button { border-radius: 999px; padding: 7px 15px; }
+.mode-tabs button[aria-pressed=true] { background: #24252a; color: white; }
+.compare-pair { gap: 16px; }
+.compare-pair figure, .wipe-view { border-radius: 12px; }
+.comparison-note { line-height: 1.85; }
+.comparison-downloads { font-size: 12px; gap: 22px; }
+.technical-note { font-size: 12px; line-height: 1.9; }
+.technical-note summary { font-weight: 500; color: #505e67; }
+.citation { padding-top: 32px; }
+.citation-heading button { border-radius: 999px; padding: 8px 16px; color: #505a64; font-weight: 500; }
+pre { border-radius: 14px; background: #f2f3f5; padding: 26px; font-size: 12px; line-height: 1.85; }
+footer { padding: 44px 24px 48px; background: #f5f6f7; line-height: 1.9; }
+footer > span { font-size: 20px; font-weight: 650; letter-spacing: -.6px; }
+
+@media (max-width: 1000px) {
+  .preview-grid { gap: 16px; }
+  .preview-frame { height: 186px; }
+  .preview-grid strong { font-size: 16px; }
+  .preview-kind { font-size: 8px; letter-spacing: .7px; }
+  .preview-grid figcaption { font-size: 12px; }
+  .navigation > div { gap: 22px; }
+  .title-sub { font-size: 38px; }
+  .desktop-break { display: none; }
+  .section { padding-block: 60px; }
+  .comparison-toolbar { align-items: flex-start; flex-direction: column; }
+}
+
+@media (max-width: 700px) {
+  .wrap, .narrow { width: calc(100% - 40px); }
+  .navigation { width: calc(100% - 24px); margin-top: 12px; padding: 11px 17px; }
+  .navigation > div { gap: 15px; font-size: 11px; }
+  .preview-strip { width: calc(100% - 32px); margin-top: 30px; padding-bottom: 28px; }
+  .preview-heading { gap: 10px; margin-bottom: 15px; }
+  .preview-heading .eyebrow { font-size: 8px; letter-spacing: .85px; }
+  .preview-heading button { font-size: 11px; padding: 5px 12px; }
+  .preview-grid { grid-template-columns: 1fr; gap: 30px; }
+  .preview-frame { height: auto; aspect-ratio: 16/9; border-radius: 10px; }
+  .preview-grid figure:first-child .preview-frame { aspect-ratio: 16/5; }
+  .preview-kind { font-size: 9px; letter-spacing: 1px; }
+  .preview-grid strong { font-size: 19px; }
+  .preview-grid figcaption { margin-top: 14px; font-size: 13px; }
+  .preview-note { font-size: 10px; line-height: 1.9; }
+  .hero { padding-top: 46px; }
+  .hero-intro > .eyebrow { font-size: 10px; letter-spacing: 0; padding: 5px 12px; margin-bottom: 24px; }
+  .title-brand { font-size: 42px; margin-bottom: 16px; }
+  .title-brand img { width: 44px; height: 44px; }
+  .title-sub { font-size: 32px; line-height: 1.25; letter-spacing: -1.15px; }
+  .authors { font-size: 13px; column-gap: 13px; row-gap: 5px; }
+  .affiliations { font-size: 11px; column-gap: 14px; row-gap: 5px; }
+  .paper-links { gap: 9px; }
+  .pill { font-size: 12px; padding: 8px 18px; min-height: 42px; }
+  .teaser { margin-top: 38px; padding-bottom: 30px; }
+  .teaser > a, .paper-figure > a { padding: 8px; border-radius: 10px; }
+  .teaser figcaption { font-size: 14px; }
+  .section { padding-block: 46px; }
+  h2 { font-size: 27px; }
+  h3 { font-size: 22px; margin-top: 38px; }
+  .intro, .abstract { font-size: 15px; }
+  .abstract { line-height: 1.9; }
+  .interaction-guide { grid-template-columns: 1fr; gap: 22px; }
+  .viewer-tools { align-items: flex-start; flex-direction: column; }
+  .view-tabs { width: 100%; gap: 3px; justify-content: space-between; }
+  .view-tabs button { font-size: 12px; padding: 8px; }
+  .view-tabs button span { font-size: 10px; }
+  .comparison-downloads { flex-direction: column; gap: 8px; }
+  .compare-pair { gap: 12px; }
+  pre { padding: 18px; font-size: 11px; }
+}
+
+@media (max-width: 580px) {
+  .navigation { position: relative; top: 0; border-radius: 22px; flex-direction: column; gap: 10px; }
+  .navigation > div { flex-wrap: wrap; justify-content: center; gap: 7px 14px; }
+  .wordmark { font-size: 16px; }
+  .title-sub { font-size: 29px; }
+  .affiliations span { white-space: normal; }
+  .lab-stage { width: 100%; max-width: 100%; }
+  .launch-button { font-size: 12px; padding: 12px 16px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pill, .navigation a, .preview-heading button { transition: color .15s ease, background-color .15s ease, border-color .15s ease; }
+}

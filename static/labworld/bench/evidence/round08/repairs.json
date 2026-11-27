@@ -1,0 +1,222 @@
+{
+  "fromRound": "round07",
+  "toRound": "round08",
+  "repairs": [
+    {
+      "issue": "R00-011",
+      "change": "Replaced cylindrical grips and tubular hooks with source-supported waisted grips, gray surface panels and broad gray finger wings. Moved yellow/dark controls to the source-visible left side while retaining gray-white central plungers. Lower sleeve and white shaft are now one continuous capped loft; removed unsupported external thin rods. Kept source-static XY, axis rotation and lengths, with only numerical support-height correction.",
+      "sourceEvidence": [
+        "reference/source_000.png",
+        "reference/source_200.png",
+        "reference/source_688.png"
+      ],
+      "uncertainty": "Source resolves the broad silhouette and side-control arrangement, but not exact product models, hidden mechanisms, display values or dimensions. Middle dark collar insets and slightly broader middle/right wings reflect visible coarse differences only.",
+      "checks": [
+        {
+          "asset": "obj_pipette_1",
+          "sourceAxisXYUnchanged": true,
+          "sourceAxisRotationUnchanged": true,
+          "oldLocalAxisEndpointsY": [
+            -0.10604545474052429,
+            0.1060454472899437
+          ],
+          "newLocalAxisEndpointsY": [
+            -0.106045451015234,
+            0.1060454472899437
+          ],
+          "supportLowestZ": 0.0,
+          "rootZCorrection": -3.230525180697441e-09,
+          "coreShaftSleeveGripOneConnectedMesh": "R08 continuous pipette grip sleeve and shaft",
+          "solidAttachmentWitnessesInsideBody": [
+            "wing neck",
+            "side button neck",
+            "plunger neck"
+          ],
+          "removedUnverifiedExternalThinRod": true
+        },
+        {
+          "asset": "obj_pipette_2",
+          "sourceAxisXYUnchanged": true,
+          "sourceAxisRotationUnchanged": true,
+          "oldLocalAxisEndpointsY": [
+            -0.11130475997924805,
+            0.11130475997924805
+          ],
+          "newLocalAxisEndpointsY": [
+            -0.11130475997924805,
+            0.11130475997924805
+          ],
+          "supportLowestZ": 0.0,
+          "rootZCorrection": -4.627509042620659e-09,
+          "coreShaftSleeveGripOneConnectedMesh": "R08 continuous pipette grip sleeve and shaft.001",
+          "solidAttachmentWitnessesInsideBody": [
+            "wing neck",
+            "side button neck",
+            "plunger neck"
+          ],
+          "removedUnverifiedExternalThinRod": true
+        },
+        {
+          "asset": "obj_pipette_3",
+          "sourceAxisXYUnchanged": true,
+          "sourceAxisRotationUnchanged": true,
+          "oldLocalAxisEndpointsY": [
+            -0.11109981685876846,
+            0.11109989136457443
+          ],
+          "newLocalAxisEndpointsY": [
+            -0.11109985411167145,
+            0.11109989136457443
+          ],
+          "supportLowestZ": 0.0,
+          "rootZCorrection": -3.3178366720676422e-09,
+          "coreShaftSleeveGripOneConnectedMesh": "R08 continuous pipette grip sleeve and shaft.002",
+          "solidAttachmentWitnessesInsideBody": [
+            "wing neck",
+            "side button neck",
+            "plunger neck"
+          ],
+          "removedUnverifiedExternalThinRod": true
+        }
+      ],
+      "adjacentSeparation": [
+        {
+          "a": "pipette_1",
+          "b": "pipette_2",
+          "overlapAxesMetres": [
+            -0.0193425714969635,
+            0.21090543270111084,
+            0.019200000911951065
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "pipette_2",
+          "b": "pipette_3",
+          "overlapAxesMetres": [
+            -0.0014659762382507324,
+            0.21139657497406006,
+            0.019200000911951065
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "pipette_1",
+          "b": "green_rack",
+          "overlapAxesMetres": [
+            -0.02292861044406891,
+            0.12930375337600708,
+            0.019200000911951065
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "pipette_3",
+          "b": "green_empty_rack",
+          "overlapAxesMetres": [
+            -0.011812269687652588,
+            -0.017135143280029297,
+            0.019200000911951065
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "pipette_1",
+          "b": "beaker",
+          "overlapAxesMetres": [
+            0.050683945417404175,
+            -0.023403644561767578,
+            0.017200000816956162
+          ],
+          "aabbIntersect": false
+        }
+      ]
+    },
+    {
+      "issue": "R00-009",
+      "change": "Preserved the existing long sensor cable arc and bent only its first ten rings into the existing sensor back housing, removing the visibly floating cut end. No unobserved connector or full hidden cable routing is claimed.",
+      "endpointBefore": [
+        0.06909235566854477,
+        0.9710000157356262,
+        0.5459218621253967
+      ],
+      "endpointAfter": [
+        0.0790543183684349,
+        0.9879999160766602,
+        0.513885498046875
+      ]
+    },
+    {
+      "issue": "R00-008",
+      "change": "Added the actually recorded broad dark marks to the two pink lid surfaces, using perspective-corrected source patches that exclude the foreground green rack. Increased these lids opacity to match the source-visible closed pink surfaces; no letters or product claims were invented.",
+      "textures": [
+        "pink_front_lid.png",
+        "pink_rear_lid.png"
+      ],
+      "provenance": "prepare_detail_textures.py / pinkLidQuads"
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.013079345226287842,
+        0.058500003069639206,
+        0.09495580196380615
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "green_empty_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.06289759278297424,
+        0.03498000279068947,
+        -0.011232137680053711
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "low_pink_box_2",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.09542804956436157,
+        0.03498000279068947,
+        -0.002917349338531494
+      ]
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "pipette_1",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.02292861044406891,
+        0.019200000911951065,
+        0.12930375337600708
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "tipbox_lavender",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.0991215929389,
+        0.02531086839735508,
+        -0.009906232357025146
+      ]
+    }
+  ],
+  "closure": "Repairs require independent visual review; no automatic issue closure."
+}

@@ -1,0 +1,32 @@
+{
+  "engine": "Cycles",
+  "backend": "CUDA",
+  "devices": [
+    {
+      "name": "NVIDIA A100-PCIE-40GB",
+      "type": "CUDA",
+      "used": true
+    },
+    {
+      "name": "AMD EPYC 7H12 64-Core Processor",
+      "type": "CPU",
+      "used": false
+    },
+    {
+      "name": "NVIDIA A100-PCIE-40GB",
+      "type": "OPTIX",
+      "used": false
+    }
+  ],
+  "resolution": [
+    2400,
+    1500
+  ],
+  "samples": 64,
+  "views": [
+    "source",
+    "front_oblique",
+    "opposite_side",
+    "overhead_detail"
+  ]
+}

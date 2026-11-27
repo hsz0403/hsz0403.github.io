@@ -1,0 +1,30 @@
+LabWorld licensing scope
+
+LabWorld-authored software and its associated software documentation are
+licensed under the MIT License in LICENSE.txt. This includes the authored
+website and interactive viewer code. Preserve the copyright and permission
+notice when redistributing the software.
+
+Third-party code retains its original copyright notices and licenses and is
+not relicensed by this notice. The Three.js dependency and its helper modules
+retain the MIT notice in vendor/three/LICENSE-three.txt.
+
+The Manrope Latin variable webfont in assets/fonts/ is copyright 2018
+The Manrope Project Authors and is distributed under the SIL Open Font
+License 1.1 in assets/fonts/OFL-Manrope.txt, not the project-code MIT license.
+It was obtained from Google Fonts and is served locally for this website.
+
+The project-code MIT license does NOT cover the paper PDF, paper text and
+figures, photographs, video frames, videos, rendered images, logos, textures,
+3D models, datasets, or other non-code assets. In particular, files under
+assets/ and the interactive scene model bench/bench.glb are excluded from
+this code-license grant. Their applicable licenses and permissions must be
+checked separately; public access alone does not grant a blanket reuse right.
+
+Manufacturer manuals are linked as references and remain subject to their
+own terms. Demonstration geometry and mechanism limits are not manufacturer
+CAD, validated instrument specifications, or physical operating instructions.
+
+Repository and detailed attribution:
+https://github.com/hsz0403/labworld
+https://github.com/hsz0403/labworld/blob/main/docs/ATTRIBUTION.md

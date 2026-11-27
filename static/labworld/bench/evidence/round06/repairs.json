@@ -1,0 +1,111 @@
+{
+  "fromRound": "round05",
+  "toRound": "round06",
+  "repairs": [
+    {
+      "issue": "R05-002",
+      "change": "Replaced hard stepped near-vertical enclosure front with a continuous rounded longer slope and compressed/narrowed the top pedestal and bore block. Removed inherited generated-mesh yaw from the new manufactured shell; source-view fitting further aligns the assembled instrument."
+    },
+    {
+      "issue": "R00-010",
+      "change": "Removed the thin rectangular bottom seam mesh whose unrounded corners protruded from the rounded heater shell in R05 close views. The actual enclosing shell and feet are retained."
+    },
+    {
+      "issue": "R03-002",
+      "change": "Retained planar silver block top and physical circular hole walls; darkened only the inner bore faces, which were over-bright in R05 oblique rendering. Dark bottom disks remain inside the holes rather than covering the top openings."
+    },
+    {
+      "issue": "R00-011",
+      "change": "Replaced the partially buried rectangular volume patches with small meshes following the actual tapered cylindrical grip surface, eliminating Y-shaped occlusion without a floating plate."
+    },
+    {
+      "issues": [
+        "R04-001",
+        "R00-010"
+      ],
+      "change": "Mapped a perspective-corrected crop of the actual source0s front panel onto the existing flush sloping panel. Removed the R05 illustrative display strips and button glyphs. Source pixels are preserved, no readable digits/brand are reconstructed or invented; low native source resolution remains a limit.",
+      "texture": "heater_front_source_rectified.png",
+      "provenance": "heater_front_provenance.json",
+      "alignment": "Fixed source camera. Heater body manual source bounds approximately x284..578,y661..900 (1920x1200); corrected model projection approximately x279..571,y661..896. Front-panel crop matched to independently selected source-visible corners. These are approximate image constraints, not measured 3D dimensions."
+    },
+    {
+      "issue": "R05-003",
+      "change": "Replaced only the two visible middle rectangular outlet backing plates with paired circular faces. Existing slot locations and left rectangular stations remain; hidden connectors are not inferred."
+    },
+    {
+      "issue": "R00-009",
+      "change": "Routed previously free-ending monitor leads into the modeled back shell and under the existing foot. Visible slack arcs differ; exact hidden sockets remain unspecified rather than claimed as observed."
+    },
+    {
+      "issue": "R05-001",
+      "change": "Fixed linear/sRGB texture encoding. Restored the R04 tabletop base reflectance and retained only subtle recorded intensity variation. Requires browser and GPU review."
+    },
+    {
+      "issue": "R00-013",
+      "change": "Requested weaker browser directional light with stronger diffuse fill and reduced shadow offset. This is a rendering edit, separate from model accuracy."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.010898828506469727,
+        0.03400000184774399,
+        0.10288619995117188
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "green_empty_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.1029999852180481,
+        0.03490000218153,
+        -0.008784890174865723
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "low_pink_box_2",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.09542804956436157,
+        0.03490000218153,
+        -0.002917349338531494
+      ]
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "pipette_1",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.046287767589092255,
+        0.01920000626027335,
+        0.12913137674331665
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "tipbox_lavender",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.0991215929389,
+        0.02531086839735508,
+        -0.03690624237060547
+      ]
+    }
+  ],
+  "closure": "Repairs require independent visual review; no automatic issue closure."
+}

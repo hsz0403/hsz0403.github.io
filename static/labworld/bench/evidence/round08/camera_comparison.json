@@ -1,0 +1,146 @@
+{
+  "previous": "round07",
+  "current": "round08",
+  "matchedCameraCount": 11,
+  "allIdentical": true,
+  "cameras": [
+    {
+      "name": "source",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0.0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "central_close",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "fresh_right_top",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r02_heater_front",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r03_heater_right",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r03_shelf_close",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r05_keyboard_top",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r05_pink_rear_gap",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r06_heater_left_low",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r06_pipette_profile",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    },
+    {
+      "name": "r06_wall_front",
+      "maxAbsoluteDifferences": {
+        "position": 0.0,
+        "quaternion": 0.0,
+        "fov": 0,
+        "aspect": 0.0
+      },
+      "identical": true
+    }
+  ],
+  "previousLighting": [
+    {
+      "type": "HemisphereLight",
+      "intensity": 1.55
+    },
+    {
+      "type": "DirectionalLight",
+      "intensity": 0.55
+    },
+    {
+      "type": "DirectionalLight",
+      "intensity": 0.6
+    }
+  ],
+  "currentLighting": [
+    {
+      "type": "HemisphereLight",
+      "intensity": 1.55
+    },
+    {
+      "type": "DirectionalLight",
+      "intensity": 0.55
+    },
+    {
+      "type": "DirectionalLight",
+      "intensity": 0.6
+    }
+  ]
+}

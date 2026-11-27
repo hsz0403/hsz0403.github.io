@@ -1,0 +1,96 @@
+{
+  "revision": "2026-11-27",
+  "paper": "https://arxiv.org/abs/2610.36592v2",
+  "assets": [
+    {
+      "path": "assets/LabWorld.pdf",
+      "source": "arXiv:2610.36592v2",
+      "description": "Local typeset manuscript used for the replacement submission; 20 pages, 16 authors.",
+      "sha256": "74aaa8cd0f138611ce2780208186c7e328b09fb9c31b49c545ab84be38e6381f"
+    },
+    {
+      "path": "assets/figure1.webp",
+      "source": "arXiv:2610.36592v2, Figure 1",
+      "description": "Rendered from the replacement manuscript figure without changing its contents.",
+      "sha256": "8d47c169dd9a947e47829d702c7d4ef003a23d2151a4893cc5734d6c4f7b23c5"
+    },
+    {
+      "path": "assets/figure2.webp",
+      "source": "arXiv:2610.36592v2, Figure 2",
+      "description": "Rendered from the replacement manuscript figure without changing its contents.",
+      "sha256": "07e4d2179ffe21422c0129cf69c2621634428726231af6e940258d7cf7773d9e"
+    },
+    {
+      "path": "assets/figure3.webp",
+      "source": "arXiv:2610.36592v2, Figure 3",
+      "description": "Rendered from the replacement manuscript figure without changing its contents.",
+      "sha256": "1505c4ca2191dff19ac8b18a38fbeef0baae68829dd77ea059cfe4be67a82d92"
+    },
+    {
+      "path": "assets/pipetting-105-comparison.mp4",
+      "source": "Pipetting success-105; V6.1 replay",
+      "description": "Source observation on the left; reconstructed replay on the right. Original frame sequence retained. Qualitative demonstration, not a new benchmark run.",
+      "sha256": "d5b778c88c2edffdeda9d2a89fe0bf9e7806f6c1de287049bfce2e918e0be09c"
+    },
+    {
+      "path": "assets/pipetting-105-poster.webp",
+      "source": "Pipetting success-105; V6.1 replay",
+      "description": "Unmodified comparison frame at 1.5 s, encoded as WebP.",
+      "sha256": "5293f2894fdb5b644cf69d77768ecdbca2bc96b3f89f4fbb30b720064e80f7a5"
+    },
+    {
+      "path": "assets/pipetting-105-preview.mp4",
+      "source": "Pipetting success-105; V6.1 replay",
+      "description": "Reconstruction half of the comparison, cropped for the introductory preview. Full observation/reconstruction comparison is available below.",
+      "sha256": "6e2c0980a2b3aca4ba1ba09def3452656c5f5d7429a7f759c13c788b669076a1"
+    },
+    {
+      "path": "assets/pipetting-105-preview.webp",
+      "source": "Pipetting success-105; V6.1 replay",
+      "description": "Reconstruction half of the frame at 1.5 s.",
+      "sha256": "0170b73cb21f7f1d5180af752d0f9390f9e6f919a7f9522f8b9686753dd8e651"
+    },
+    {
+      "path": "assets/pipetting-108-comparison.mp4",
+      "source": "Pipetting success-108; V6.1 replay",
+      "description": "Source observation on the left; reconstructed replay on the right. Original frame sequence retained. Qualitative demonstration, not a new benchmark run.",
+      "sha256": "6dd4e77b3954ecf6f0879ba87c7be22d4078f70bfff82522335ec0e169a13afd"
+    },
+    {
+      "path": "assets/pipetting-108-poster.webp",
+      "source": "Pipetting success-108; V6.1 replay",
+      "description": "Unmodified comparison frame at 1.5 s, encoded as WebP.",
+      "sha256": "56f1bbaa0748094c3c12204a82ee7cb9699fa5b9899fd04edd1e74f30b7f8b32"
+    },
+    {
+      "path": "assets/vortexing-26-comparison.mp4",
+      "source": "Vortexing success_v-26; reviewed self-built V2 replay",
+      "description": "Source observation on the left; reconstructed replay on the right. Original frame sequence retained. Qualitative demonstration, not a new benchmark run.",
+      "sha256": "3b42fbac03f6f02052c899ea2524979678d026b438d3a7533a355770595b9768"
+    },
+    {
+      "path": "assets/vortexing-26-poster.webp",
+      "source": "Vortexing success_v-26; reviewed self-built V2 replay",
+      "description": "Unmodified comparison frame at 1.5 s, encoded as WebP.",
+      "sha256": "6b1405e85050da9dd4fa58b09d2e61085320d77f28ff9290fda90a723e26575b"
+    },
+    {
+      "path": "assets/vortexing-26-preview.mp4",
+      "source": "Vortexing success_v-26; reviewed self-built V2 replay",
+      "description": "Reconstruction half of the comparison, cropped for the introductory preview. Full observation/reconstruction comparison is available below.",
+      "sha256": "f9c5a85c055961362845687c8a3e57a06397ce57f1fb5534e30559bae95ba1fb"
+    },
+    {
+      "path": "assets/vortexing-26-preview.webp",
+      "source": "Vortexing success_v-26; reviewed self-built V2 replay",
+      "description": "Reconstruction half of the frame at 1.5 s.",
+      "sha256": "57f93ccea5e5f197d361687b895851cac08d1decf225e862ea1f05881da3ec38"
+    },
+    {
+      "path": "bench/bench.glb",
+      "source": "Pipetting success-107; paper bench visual-review round08",
+      "description": "Separate interactive reconstruction of the initial tabletop layout. No people, hands or robot arms. Movement and lid controls are illustrative, not a validated physics simulator.",
+      "sha256": "8c29070f51a82e06fe9556525f6228736171e87cb612308227af91d1ace90c2f"
+    }
+  ]
+}

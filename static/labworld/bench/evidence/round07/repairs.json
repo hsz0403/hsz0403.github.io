@@ -1,0 +1,168 @@
+{
+  "fromRound": "round06",
+  "toRound": "round07",
+  "repairs": [
+    {
+      "issue": "R00-001",
+      "change": "Narrowed and raised the empty green rack to the source-visible silhouette; replaced shallow ends with broad upper panels and real lower windows, retained two open support levels and the existing 3x4 compartment count. Shifted root toward its source projection while preserving separation from the orange rack and pink boxes. Corrected this rack only from turquoise to source-supported green.",
+      "sourceEvidence": [
+        "reference/source_000.png",
+        "reference/source_200.png",
+        "reference/source_688.png",
+        "reference/green_rack_detail.png"
+      ],
+      "uncertainty": "Dimensions and obscure lower ribs are image-guided approximations. The source does not establish a hidden rack count or product model."
+    },
+    {
+      "issue": "R03-005",
+      "change": "Retained the accepted foreground rack scale, 96 holes, 20 microtubes and attached caps. Translated it right 11.5 mm and toward the rear 27 mm to align the static source0 footprint; no camera or size change."
+    },
+    {
+      "check": "R07 rack support and separation",
+      "tabletopSupport": [
+        {
+          "asset": "green_empty_rack",
+          "lowestEvaluatedZ": 0.0
+        },
+        {
+          "asset": "green_rack",
+          "lowestEvaluatedZ": 0.0
+        }
+      ],
+      "adjacentBounds": [
+        {
+          "a": "green_empty_rack",
+          "b": "orange_rack",
+          "overlapAxesMetres": [
+            -0.013079345226287842,
+            0.09495580196380615,
+            0.058500003069639206
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "green_empty_rack",
+          "b": "tipbox_pink",
+          "overlapAxesMetres": [
+            0.06289759278297424,
+            -0.011232137680053711,
+            0.03490000218153
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "green_empty_rack",
+          "b": "low_pink_box_2",
+          "overlapAxesMetres": [
+            0.07546952366828918,
+            -0.08204948902130127,
+            0.03790000081062317
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "green_empty_rack",
+          "b": "pipette_3",
+          "overlapAxesMetres": [
+            -0.019076377153396606,
+            -0.017001092433929443,
+            0.01920000634201874
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "green_rack",
+          "b": "pipette_1",
+          "overlapAxesMetres": [
+            -0.03478775918483734,
+            0.12930375337600708,
+            0.01920000626027335
+          ],
+          "aabbIntersect": false
+        },
+        {
+          "a": "green_rack",
+          "b": "tipbox_lavender",
+          "overlapAxesMetres": [
+            0.0991215929389,
+            -0.009906232357025146,
+            0.02531086839735508
+          ],
+          "aabbIntersect": false
+        }
+      ],
+      "interactiveRootsPreserved": 27
+    },
+    {
+      "issue": "R00-012",
+      "change": "Changed only the four orange/yellow small triangular knobs into wider rounded three-lobed molded handles, retaining the five observed assembly centers and metal spouts. The blue handle remains distinct. Internal plumbing and exact dimensions are unobserved."
+    },
+    {
+      "issue": "R00-012",
+      "change": "Split the shelf pink silhouette into a neutral lower package and an upper rounded soft pack based on the original visible crop. Removed the old rigid pink carton and its unsuitable flat source decal. Unseen rear/folds remain approximate, without fabricated branding."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.013079345226287842,
+        0.058500003069639206,
+        0.09495580196380615
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "green_empty_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.06289759278297424,
+        0.03490000218153,
+        -0.011232137680053711
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "low_pink_box_2",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.09542804956436157,
+        0.03490000218153,
+        -0.002917349338531494
+      ]
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "pipette_1",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.03478775918483734,
+        0.01920000626027335,
+        0.12930375337600708
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "tipbox_lavender",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.0991215929389,
+        0.02531086839735508,
+        -0.009906232357025146
+      ]
+    }
+  ],
+  "closure": "Repairs require independent visual review; no automatic issue closure."
+}

@@ -1,0 +1,18 @@
+/* A decorative interaction layer, scoped to the paper title, not its figures. */
+.hero-intro { position:relative; isolation:isolate; }
+.hero-intro > :not(canvas) { position:relative; z-index:1; }
+#hero-network {
+  position:absolute;
+  inset:-46px -28px;
+  width:calc(100% + 56px);
+  height:calc(100% + 92px);
+  pointer-events:none;
+  z-index:0;
+  mask-image:linear-gradient(transparent,black 12%,black 83%,transparent);
+}
+.hero-intro h1, .hero-intro .authors, .hero-intro .affiliations, .hero-intro .equal {
+  text-shadow:0 1px 8px #fafafa,0 0 3px #fafafa;
+}
+@media (max-width:700px) {
+  #hero-network { inset:-24px -10px; width:calc(100% + 20px); height:calc(100% + 48px); opacity:.65; }
+}

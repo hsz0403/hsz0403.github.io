@@ -1,0 +1,723 @@
+{
+  "round": "round03",
+  "reviewer": "paper_bench_critic_r03",
+  "reviewMode": "全新独立critic。先实际查看三张源帧并写独立清单，再读统一prompt和R02反馈保持ID；未读builder代码或自评。正式截图前新浏览器验证manifest.round===round03。",
+  "renderBackend": "实际Chromium WebGL截图，ANGLE (Mesa, llvmpipe (LLVM 21.1.8 256 bits), OpenGL 4.5) 软件渲染；不是离线GPU高清渲染。",
+  "staticStateReference": "episode107，初始静态布局以0.000 s为准；2.000 s和6.875 s仅作器材外观与可见结构补充。",
+  "referenceFrames": [
+    "../../reference/source_000.png",
+    "../../reference/source_200.png",
+    "../../reference/source_688.png"
+  ],
+  "intentionalOmissions": [
+    "人物",
+    "双手",
+    "左右机械臂"
+  ],
+  "matchedPreviousViews": [
+    "source",
+    "central_close",
+    "right_cluster",
+    "heater_low_left",
+    "wall_and_shelf",
+    "fresh_tipbox_side",
+    "fresh_right_top",
+    "r02_rack_gap",
+    "r02_heater_front",
+    "r02_microtube_top"
+  ],
+  "newCriticViews": [
+    "r03_pipette_oblique",
+    "r03_rear_boxes_side",
+    "r03_heater_right",
+    "r03_shelf_close",
+    "r03_pink_rack_side",
+    "r03_microtube_low"
+  ],
+  "viewedScreenshots": [
+    "source.png",
+    "central_close.png",
+    "right_cluster.png",
+    "heater_low_left.png",
+    "wall_and_shelf.png",
+    "fresh_tipbox_side.png",
+    "fresh_right_top.png",
+    "r02_rack_gap.png",
+    "r02_heater_front.png",
+    "r02_microtube_top.png",
+    "r03_pipette_oblique.png",
+    "r03_rear_boxes_side.png",
+    "r03_heater_right.png",
+    "r03_shelf_close.png",
+    "r03_pink_rack_side.png",
+    "r03_microtube_low.png",
+    "joint_tipbox_lavender_min.png",
+    "joint_tipbox_lavender_max.png",
+    "joint_clear_box_min.png",
+    "joint_clear_box_max.png"
+  ],
+  "sourceCrops": [
+    {
+      "file": "source_right_crop.png",
+      "source": "../../reference/source_000.png",
+      "regionXYWH": [
+        1210,
+        575,
+        380,
+        505
+      ],
+      "scale": 2,
+      "purpose": "仅裁切放大原帧，未改变画面内容。"
+    },
+    {
+      "file": "source_center_crop.png",
+      "source": "../../reference/source_000.png",
+      "regionXYWH": [
+        900,
+        680,
+        410,
+        350
+      ],
+      "scale": 2,
+      "purpose": "仅裁切放大原帧，未改变画面内容。"
+    },
+    {
+      "file": "source_heater_crop.png",
+      "source": "../../reference/source_000.png",
+      "regionXYWH": [
+        250,
+        650,
+        355,
+        260
+      ],
+      "scale": 2,
+      "purpose": "仅裁切放大原帧，未改变画面内容。"
+    },
+    {
+      "file": "source_shelf_crop.png",
+      "source": "../../reference/source_000.png",
+      "regionXYWH": [
+        0,
+        0,
+        1920,
+        210
+      ],
+      "scale": 2,
+      "purpose": "仅裁切放大原帧，未改变画面内容。"
+    }
+  ],
+  "verdict": "R03存在可见几何改善，但不能称精确复原。绿架梁厚、移液器中间按钮/白下段、盒塔薄透明盖、孔板圆度和墙阀结构均真实变化；仍有结构及比例差异。新低侧视确认粉盒与绿架穿插P1，白管翻盖在规整化中缺失。保留16个旧ID，7项按原缺陷范围accepted、9项partial，新增5项open。accepted只针对对应旧缺陷，不覆盖整件资产、隐藏表面或精确尺寸。",
+  "inheritedIssueCounts": {
+    "partial": 9,
+    "accepted": 7,
+    "open": 0,
+    "uncertain": 0,
+    "total": 16
+  },
+  "counts": {
+    "partial": 9,
+    "accepted": 7,
+    "open": 5,
+    "uncertain": 0,
+    "total": 21
+  },
+  "issues": [
+    {
+      "id": "R00-001",
+      "priority": "P1",
+      "category": "A",
+      "object": "Second green empty rack",
+      "status": "partial",
+      "problem": "第二个绿色空架曾缺失；R01补件的器材结构仍与源图不符。",
+      "review": "R03同机位及新增低侧视显示细圆杆改为较厚方梁，前侧有矩形开窗，但仍是规则梁格笼架。源可见的是较宽塑料侧面、较大的局部实心板和开槽，并非均匀梁格。只能认定梁厚改善，器材结构仍未对齐。与粉盒另有新穿插，见R03-003。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_right_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "source.png",
+          "fresh_right_top.png",
+          "r03_pipette_oblique.png",
+          "r03_pink_rack_side.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "按source_right_crop重建宽侧壁、局部实心侧板及槽口，保留两层关系；同时让粉盒和橙架保持实际间隙。"
+    },
+    {
+      "id": "R00-002",
+      "priority": "P1",
+      "category": "A",
+      "object": "Left cardboard tray and yellow/orange holders",
+      "status": "accepted",
+      "problem": "左侧开放纸托盒及黄/橙色小架曾缺失。",
+      "review": "实际源位、低左和右侧近景仍看见加热器左后开放纸托、分开的黄色和橙色架。原缺项未复现，可见开放轮廓成立。此状态仅关闭缺失问题，黄色架近景网格粗糙、源遮挡后的完整尺寸不在本项验收范围。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "heater_low_left.png",
+          "r03_heater_right.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png"
+        ]
+      },
+      "fix": "保留原缺项补全结果；不要把被遮挡部分、精确尺寸和材质视为已核实。"
+    },
+    {
+      "id": "R00-003",
+      "priority": "P1",
+      "category": "A",
+      "object": "Right-front clear ribbed box",
+      "status": "accepted",
+      "problem": "右前方开放透明盒曾被白色板替代。",
+      "review": "右前是透明竖肋盒而非白板，有独立相连的翻盖，静态初态为开盖。本轮两个活动端点已逐张打开，未见盖脱落或穿桌，且与橙架保持分离。只接受原器材类型及盖缺失的修正，不认证源中不可见底面和真实机械限位。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "right_cluster.png",
+          "fresh_right_top.png",
+          "joint_clear_box_min.png",
+          "joint_clear_box_max.png"
+        ],
+        "previous": [
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "保持透明盒和铰接关系，后续改变布局须重新检查端点与邻物间隙。"
+    },
+    {
+      "id": "R00-004",
+      "priority": "P1",
+      "category": "A",
+      "object": "Plastic beaker",
+      "status": "accepted",
+      "problem": "烧杯曾过高且为直圆柱，缺少倾倒口。",
+      "review": "本轮斜近景仍呈上宽下窄杯壁，杯口有明确倒口，不再是旧直圆柱。原轮廓缺陷未复现。源杯更乳白，渲染杯壁接近透明，但原问题中直圆柱和缺倒口可按范围关闭，不能宣称精确材质、壁厚、容量已恢复。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "central_close.png",
+          "fresh_tipbox_side.png",
+          "joint_tipbox_lavender_min.png"
+        ],
+        "previous": [
+          "../../round02/critic/central_close.png",
+          "../../round02/critic/joint_tipbox_lavender_min.png"
+        ]
+      },
+      "fix": "保留锥度和倒口；材质后续以源中乳白透光观感调节，隐藏壁厚不应推断。"
+    },
+    {
+      "id": "R00-005",
+      "priority": "P2",
+      "category": "A",
+      "object": "Foreground microtube rack",
+      "status": "accepted",
+      "problem": "前景架的白管装载排位置错误；R01又变成不符源图的方格细杆架。",
+      "review": "当前为圆孔实心块，前部空孔区和后方两排装载关系实际可见，旧方格细杆架未回归。此项只关闭器材大类和装载区关系。整体投影尺寸偏小另列R03-005，白管缺翻盖另列R03-001，不能把这些视作整件已通过。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_center_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "source.png",
+          "central_close.png",
+          "r02_microtube_top.png",
+          "r03_microtube_low.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/central_close.png",
+          "../../round02/critic/r02_microtube_top.png"
+        ]
+      },
+      "fix": "保留圆孔阵列与装载区位置；分别修R02-001、R03-001及R03-005，勿通过增加管数代替轮廓调整。"
+    },
+    {
+      "id": "R00-006",
+      "priority": "P2",
+      "category": "A",
+      "object": "Orange rack and conical tubes",
+      "status": "partial",
+      "problem": "橙架和管盖曾皱缩变形，橙盖分布随意。",
+      "review": "R03的平顶蓝/橙短圆柱盖、局部橙盖组与R02相同，没有旧皱盖回退。但源有明显管身标签、透明度/深浅和蓝盖颜色差异，当前仍是等长、等透明、无标签的白管阵列，橙盖还是规整2×2组。看不清的总数不作硬性真值。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_right_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "right_cluster.png",
+          "fresh_right_top.png",
+          "r03_rear_boxes_side.png",
+          "joint_clear_box_min.png"
+        ],
+        "previous": [
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "按源可见位置分配盖色和浅/深标签，保留平顶盖与已分离架体；不要用完全相同的白管复制整架。"
+    },
+    {
+      "id": "R00-007",
+      "priority": "P1",
+      "category": "A",
+      "object": "White divider and computer area",
+      "status": "accepted",
+      "problem": "白色挡板缺失，并出现源图不能支持的额外直立笔记本屏幕。",
+      "review": "源位及电脑侧近景仍有白色竖挡板，未重现最早的额外直立笔记本屏幕。接受范围限于这两个旧缺陷。键盘键帽颜色、排布与源可见部分有独立差异，列R03-004，挡板后的支撑不予验真。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "right_cluster.png",
+          "joint_clear_box_min.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png"
+        ]
+      },
+      "fix": "保持已修正的挡板及屏幕数量，继续修可见键盘差异，不推断遮挡后的电脑底座。"
+    },
+    {
+      "id": "R00-008",
+      "priority": "P2",
+      "category": "A",
+      "object": "Rear box tower and pink boxes",
+      "status": "partial",
+      "problem": "后方曾有重叠重复盒塔及缺少低矮粉色盒。",
+      "review": "盒塔的厚白实盖已改为薄边透明盖、锁扣和可见内层，同机位能够确认是几何/材质变化。仍存在前方低粉盒的白色不透明底座、粉色皱缩厚盖，与源薄粉色孔盘/盒外观不符。塔中三层也过度同尺寸、透明且规整，源蓝色主体更实、下部层高有差异。数量缺项和重复塔未回归，但整体结构尚不能关闭。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_right_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "source.png",
+          "fresh_right_top.png",
+          "r03_rear_boxes_side.png",
+          "r03_pink_rack_side.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "保留单塔与薄盖，逐层核对蓝/粉/透明层的高度及不透明度；将前低粉盒改为源可见薄盘结构，并按R03-003移出绿架。"
+    },
+    {
+      "id": "R00-009",
+      "priority": "P2",
+      "category": "A",
+      "object": "Cable routing and terminations",
+      "status": "partial",
+      "problem": "平行线缆遮挡主屏，白线端头悬空；R01白线视觉上插入粉盒盖。",
+      "review": "本轮未见原白线插入粉盒盖或屏前平行线帘回退。白线在盒后遮挡消失，隐藏终点不可确认。电脑后仍有数条几乎等距平行直线，源中可见线缆更多不等弧度与交叠，整体线缆路由仍粗略。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "wall_and_shelf.png",
+          "right_cluster.png",
+          "r03_rear_boxes_side.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/wall_and_shelf.png"
+        ]
+      },
+      "fix": "重画源可见黑线的自然弧线、交叠与遮挡入口，隐藏接口明确保留未知，避免把线接到储物盒。"
+    },
+    {
+      "id": "R00-010",
+      "priority": "P2",
+      "category": "A",
+      "object": "Heater LCD and front shape",
+      "status": "accepted",
+      "problem": "加热器LCD全黑并有底部白板突出；R01蓝色补片悬浮于屏面前。",
+      "review": "低左视、正面近景和新增右侧视均显示蓝屏贴在控制斜面内，无浮起的蓝补片，底部突出白板未复现。这只关闭黑屏/浮片和突出板的旧问题。屏幕仍是带裂纹观感的细长蓝条，顶部孔块仍有异常凹凸，后者列R03-002，不能据本状态认可整台仪器。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "heater_low_left.png",
+          "r02_heater_front.png",
+          "r03_heater_right.png"
+        ],
+        "previous": [
+          "../../round02/critic/r02_heater_front.png"
+        ]
+      },
+      "fix": "保持屏面贴合及现有底部轮廓；正面纹理应再核对蓝屏宽高和源可见信息，另修R03-002。"
+    },
+    {
+      "id": "R00-011",
+      "priority": "P2",
+      "category": "A",
+      "object": "Pipette proportions and middle plunger",
+      "status": "partial",
+      "problem": "三根移液器顶部都相同黄色，细长下段偏金属针状；R01另有悬浮黑片。",
+      "review": "中间按钮和环已变为深色，三支下段由灰金属针状改成白色，旧黑浮片未回归。但新增近景显示下段是很长的连续尖锥，源则有较丰满短肩和细长近等宽的白管段；当前筒状握柄、简单弯钩与源较有起伏的握柄/指托也有差异。颜色修正不能关闭比例和结构问题。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_center_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "source.png",
+          "central_close.png",
+          "r03_pipette_oblique.png",
+          "fresh_right_top.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/central_close.png",
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "保留中间深色与两侧黄色的区别，按三支各自源轮廓重分握柄、短肩和末端细管长度，恢复更贴近源的指托，不以长尖锥替代整段吸头。"
+    },
+    {
+      "id": "R00-012",
+      "priority": "P2",
+      "category": "A",
+      "object": "Shelf supplies and wall valves",
+      "status": "partial",
+      "problem": "架上物资为通用薄片盒，墙上阀门被简化为球形旋钮和细杆。",
+      "review": "阀门不再是球加细杆，现有金属筒、接口及三角彩色柄；架上盒厚与倾角也确实改变。但源彩柄轮廓更圆/多瓣、金属支管关系不同，现有相同三角柄仍非逐件匹配。架上透明瓶组被透明矩形板堆替代，粉色软包、白盒文字/标记及软袋缺少，棕盒为大块纯色板状物。原open调整为partial而非通过。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "wall_and_shelf.png",
+          "r03_shelf_close.png",
+          "r03_heater_right.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/wall_and_shelf.png"
+        ]
+      },
+      "fix": "按源可见的阀体和圆/多瓣手柄逐件调整；架上优先做透明瓶组、粉色软包、倾斜白盒及棕箱/软袋的独立轮廓与大标记，不仅改变通用盒的倾斜。"
+    },
+    {
+      "id": "R00-013",
+      "priority": "P2",
+      "category": "B",
+      "object": "Browser illumination and shadows",
+      "status": "partial",
+      "problem": "墙上导轨和线缆的定向影子过强过硬。",
+      "review": "源位与同机位对照中，后壁支架、槽道及线缆仍投出较硬定向阴影，桌面和器材亮度偏均一；新增低侧视还可见墙面细斜条纹。没有观察到独立的光照改善，几何变化不计为本项修复。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "wall_and_shelf.png",
+          "heater_low_left.png",
+          "r03_pink_rack_side.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png",
+          "../../round02/critic/wall_and_shelf.png"
+        ]
+      },
+      "fix": "固定机位、曝光和几何，分别调整阴影柔度、接触阴影及阴影偏移，排除墙面细条纹；不要靠关闭全部阴影掩盖。"
+    },
+    {
+      "id": "R00-014",
+      "priority": "P3",
+      "category": "A",
+      "object": "Tabletop and monitor appearance",
+      "status": "partial",
+      "problem": "台面均匀空白，屏幕原先由少数粗线替代源内容。",
+      "review": "主屏仍有密集界面图像而非粗线，但近景内容被明显拉模糊，文字不能验真。台面源中人物/机械臂未遮挡的区域有少量污迹和局部深浅，本轮依然是大面积均匀灰平面，未观察到此项实际改善。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充"
+        ],
+        "render": [
+          "source.png",
+          "right_cluster.png",
+          "joint_clear_box_min.png"
+        ],
+        "previous": [
+          "../../round02/critic/source.png"
+        ]
+      },
+      "fix": "保留真实源屏幕裁切且按实际显示区域比例放置；仅在源可见台面补轻微使用痕迹，不引入夸张噪点，不虚构可读代码。"
+    },
+    {
+      "id": "R01-001",
+      "priority": "P1",
+      "category": "A",
+      "object": "Green/orange rack intersection",
+      "status": "accepted",
+      "problem": "R01新加绿架横梁直接穿过橙架。",
+      "review": "源位、复用俯视和低侧视中，绿架与橙架间可见细缝，未见旧绿横梁穿过橙架。只关闭这一对物体的穿插。新的粉盒与绿架相交另列R03-003，不用此accepted覆盖整个右侧区域。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_right_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "fresh_right_top.png",
+          "r02_rack_gap.png",
+          "r03_pipette_oblique.png"
+        ],
+        "previous": [
+          "../../round02/critic/fresh_right_top.png"
+        ]
+      },
+      "fix": "保留绿/橙间隙，重做侧壁或挪动粉盒时再次从俯视和低侧视确认。"
+    },
+    {
+      "id": "R02-001",
+      "priority": "P2",
+      "category": "A",
+      "object": "Microtube rack surface and white tube rims",
+      "status": "partial",
+      "problem": "恢复圆孔块后，近景可见绿孔板表面明显起伏，孔缘和白色管口不规则多边形、局部塌缩。",
+      "review": "同一俯拍及同一开盖近景比较，R02的大尺度皱缩和白色管口失圆确实已去掉。R03顶面仍在孔间周期性出现短斜黑缝/三角片边界，新增低侧视也可见，因此平整连续的塑料顶面尚未完整修复。不要把这种周期结构误作源中随机使用痕迹。白管有无翻盖是新R03-001，不与圆度混为一项。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s静态位置基准",
+          "source_200.png，2.000 s结构补充",
+          "source_688.png，6.875 s结构补充",
+          "source_center_crop.png，0.000 s裁切放大"
+        ],
+        "render": [
+          "r02_microtube_top.png",
+          "joint_tipbox_lavender_min.png",
+          "r03_microtube_low.png"
+        ],
+        "previous": [
+          "../../round02/critic/r02_microtube_top.png",
+          "../../round02/critic/joint_tipbox_lavender_min.png"
+        ]
+      },
+      "fix": "保持规则孔与圆管口，合并顶面接缝并校正法线/共面重叠，消除每孔之间重复斜线；再从相同俯拍和低侧视复核，不恢复旧皱缩。"
+    },
+    {
+      "id": "R03-001",
+      "priority": "P2",
+      "category": "A",
+      "object": "Microtube flip caps and exposed tube silhouette",
+      "status": "open",
+      "problem": "新圆管口修复后，前景两排小管被简化为相同的高白色开口套筒，源可见的侧连翻盖与低矮、不完全相同的口部轮廓缺失。",
+      "review": "源0秒中心裁切能看见管口旁相连的小盖/片状轮廓。R03俯拍和新增低侧视只有均匀圆环柱，露出部分明显规则且偏高。R02虽然皱缩，其口部仍有侧向盖片，R03将该可见结构一并简化，属于本轮新回退，不能用管口变圆来抵消。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s前景绿色架",
+          "source_center_crop.png"
+        ],
+        "render": [
+          "r02_microtube_top.png",
+          "r03_microtube_low.png",
+          "joint_tipbox_lavender_min.png"
+        ],
+        "previous": [
+          "../../round02/critic/r02_microtube_top.png",
+          "../../round02/critic/joint_tipbox_lavender_min.png"
+        ]
+      },
+      "fix": "在规则圆口基础上重建侧连铰接片和已打开的小盖，按源调整露出高度与可辨姿态；保持两排位置，不把所有小管复制成同高白套筒。"
+    },
+    {
+      "id": "R03-002",
+      "priority": "P2",
+      "category": "A",
+      "object": "Heater top block and ventilation geometry",
+      "status": "open",
+      "problem": "加热器顶部孔块的侧面和孔缘大尺度皱缩/三角凹陷，侧面通风孔边缘也不规整，与源可见模塑平面不符。",
+      "review": "新增右侧近景显示孔块侧面像揉皱薄片，正面近景也能见孔缘撕裂般的黑斑。源中顶块有平整台阶和规整圆孔。该缺陷R02正面已有，本轮新发现并登记，并非声称R03刚引入；R00-010只验收原屏面/浮件问题。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s左侧仪器",
+          "source_heater_crop.png"
+        ],
+        "render": [
+          "r03_heater_right.png",
+          "r02_heater_front.png"
+        ],
+        "previous": [
+          "../../round02/critic/r02_heater_front.png"
+        ]
+      },
+      "fix": "重建顶部块体的平面台阶、规则圆孔和清晰边缘，平整通风槽边缘；保留主体斜面、已贴合LCD和孔板位置，用正面与右侧视交叉检查。"
+    },
+    {
+      "id": "R03-003",
+      "priority": "P1",
+      "category": "A",
+      "object": "Pink tip box and green empty rack intersection",
+      "status": "open",
+      "problem": "绿色空架后部横梁和下层梁伸入低粉盒的白色底座及盖沿，两个独立器材发生穿插。",
+      "review": "中央斜视出现可疑重叠后，专门新增低侧机位。r03_pink_rack_side.png清楚显示绿色横杆在白色盒壁内截断，局部绿色短杆从白壁中伸出；不是透明叠影或单一投影遮挡。源粉盒在绿架后方，不能支持互相穿入。绿/橙架原穿插仍为已修复的独立问题。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s右侧粉盒与绿架",
+          "source_right_crop.png"
+        ],
+        "render": [
+          "r03_pink_rack_side.png",
+          "r03_rear_boxes_side.png",
+          "central_close.png",
+          "fresh_right_top.png"
+        ]
+      },
+      "fix": "优先将低粉盒移到绿架后方并留可见间隙，或依据源重做盒体尺寸；检查盒体全高度与绿架上下横梁，不只检测橙架。保持同一低侧截图作为回归证据。"
+    },
+    {
+      "id": "R03-004",
+      "priority": "P3",
+      "category": "A",
+      "object": "Visible keyboard key colors and layout",
+      "status": "open",
+      "problem": "键盘被表现为大面积浅灰等尺寸方键，源可见的键盘是深色键帽、细浅色标记及不同宽度功能键。",
+      "review": "源0秒右下未遮挡部分已能区分黑色键帽与浅色字符。R03电脑近景和透明盒端点图是规则浅灰方块阵列，色块和轮廓均不符。这是新登记的可见外观问题，不要求猜测源被机械臂遮挡的完整布局。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s最右侧键盘可见部分",
+          "source_200.png，2.000 s右侧键盘"
+        ],
+        "render": [
+          "right_cluster.png",
+          "fresh_right_top.png",
+          "joint_clear_box_min.png"
+        ]
+      },
+      "fix": "先修源可见键区的深色键帽、低对比小字符和宽键关系，保留遮挡区域近似标记，不以均匀方块铺满整个键盘。"
+    },
+    {
+      "id": "R03-005",
+      "priority": "P2",
+      "category": "A",
+      "object": "Foreground green rack projected size",
+      "status": "open",
+      "problem": "原视频机位下，前景绿色微量管架整体投影偏小，宽度和前后深度相对邻近器材不符。",
+      "review": "将1920×1200源帧按比例换算到1600×1000后，源绿架可见外框约160×100像素，R03源位约130×85像素，后缘也更靠画面下方。此为人工图像边界近似诊断，不是毫米标定；配合旁边紫盒和加热器的相对宽度，差异足以要求核对。R00-005仅关闭圆孔块类型和装载区问题。",
+      "evidence": {
+        "source": [
+          "source_000.png，0.000 s完整前景架",
+          "source_center_crop.png"
+        ],
+        "render": [
+          "source.png",
+          "central_close.png"
+        ]
+      },
+      "fix": "固定源相机和邻物，按绿色架可见外轮廓调整宽度、深度及后缘位置，再保持空孔/装载区域关系；先对齐轮廓，不凭单目图宣称精确物理尺度。"
+    }
+  ],
+  "jointChecks": [
+    {
+      "object": "tipbox_lavender",
+      "rangeRadians": [
+        -1.4835298641951802,
+        0
+      ],
+      "screenshots": [
+        "joint_tipbox_lavender_min.png",
+        "joint_tipbox_lavender_max.png"
+      ],
+      "result": "沿用R02固定相机中心实际查看两端。盖保持边缘连接，未见穿桌；透明叠层使闭合缝和精确盖厚仍难判断。只检查端点，真实机构最大角未知。"
+    },
+    {
+      "object": "clear_box",
+      "rangeRadians": [
+        0,
+        2.007128639793479
+      ],
+      "screenshots": [
+        "joint_clear_box_min.png",
+        "joint_clear_box_max.png"
+      ],
+      "result": "沿用R02固定相机中心实际查看两端。开、合状态都与盒体连接，未见穿桌或盖穿橙架。未验证连续运动轨迹、密封和真实机械限位。"
+    }
+  ],
+  "unverified": [
+    {
+      "category": "C",
+      "item": "人物、手及两只机械臂有意删除；其遮挡区域、桌下、设备背面与底面没有足够源证据，不要求填成确定结构。"
+    },
+    {
+      "category": "C",
+      "item": "隐藏线缆终点、管架完整装载总数和屏幕不可辨文字不能猜成事实。"
+    },
+    {
+      "category": "C",
+      "item": "单目三帧不足以确定毫米级尺寸、壁厚、真实材质参数、真实关节限位和全部支撑接触。"
+    },
+    {
+      "category": "C",
+      "item": "本轮只检查两个盖的两端，没有全运动区间碰撞或动力学模拟；也未要求物理模拟。"
+    }
+  ],
+  "captureProvenance": {
+    "manifestRound": "round03",
+    "sceneSha256": "85f365757f91ca93fc887278226bd60d64b17d7855ccc54436986e2b24328c5c",
+    "sceneBytes": 15573304,
+    "cameraCount": 16,
+    "jointScreenshotCount": 4,
+    "browserErrors": [],
+    "prompt": "prompt_zh.txt",
+    "details": "capture_details_zh.txt",
+    "runtime": "runtime_inspection.json",
+    "extraViewsFlattened": [
+      "r03_pink_rack_side.png",
+      "r03_microtube_low.png"
+    ]
+  }
+}

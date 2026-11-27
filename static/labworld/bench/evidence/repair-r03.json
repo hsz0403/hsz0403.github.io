@@ -1,0 +1,97 @@
+{
+  "fromRound": "round02",
+  "toRound": "round03",
+  "sourceReference": "reference/source_000.png",
+  "supplementaryFrames": [
+    "source_200.png",
+    "source_688.png"
+  ],
+  "repairs": [
+    {
+      "issues": [
+        "R00-005",
+        "R02-001"
+      ],
+      "change": "Replaced lumpy fused rack with a flat thick round-well block and hollow circular microtube rims. Retained footprint and two separated rear loading rows. Exact hidden hole/tube counts are not independently measured."
+    },
+    {
+      "issue": "R00-001",
+      "change": "Rebuilt the second rack as thick molded plastic end/side panels with slots, three-by-four rectangular openings and two broad rims; narrower than previous rack to retain the orange-rack separation."
+    },
+    {
+      "issue": "R00-011",
+      "change": "Rebuilt all three resting pipettes from source_000 top/tip endpoints with rounded white bodies, connected finger hooks and plungers, white tapered lower shafts and dark middle plunger. No floating colored patch, no invented display digits."
+    },
+    {
+      "issue": "R00-008",
+      "change": "Preserved one three-box tower; replaced opaque solids/thick white lids with thin semitransparent walls, colored inset trays, clear slim lids and small front latches. Low pink box also rebuilt as a thin shell."
+    },
+    {
+      "issue": "R00-012",
+      "change": "Replaced spherical gas knobs with thick triangular molded handles, metal barrel/flange, hex union and angled multi-ridge hose barb at existing five source-visible centers. Unseen plumbing is not reconstructed."
+    },
+    {
+      "issue": "R00-012",
+      "change": "Replaced repeated upright generic cartons and floating fineprint with distinct shallow clear packs, low blue packet, leaning pink/white packages, green/yellow stack, a deep brown carton and a large white package; source-guided silhouettes and broad colors, no invented product wording."
+    },
+    {
+      "issue": "R00-006",
+      "change": "Added partial pale label bands on selected conical tubes to distinguish source-visible light/clear regions. Kept flat caps and current conservative loading; exact count/label text remain unverified."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        -0.0060506463050842285,
+        0.0325000025331974,
+        0.1070246696472168
+      ],
+      "aabbIntersect": false
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ],
+      "aabbIntersect": false
+    }
+  ],
+  "tabletopSupportChecks": [
+    {
+      "asset": "pipette_1",
+      "adjustmentMetres": -0.005499997176229954,
+      "lowestEvaluatedZ": 3.976269313810121e-11
+    },
+    {
+      "asset": "pipette_2",
+      "adjustmentMetres": -0.005499997176229954,
+      "lowestEvaluatedZ": -5.5640325680172964e-11
+    },
+    {
+      "asset": "pipette_3",
+      "adjustmentMetres": -0.005499997176229954,
+      "lowestEvaluatedZ": -5.192463126135749e-11
+    },
+    {
+      "asset": "green_rack",
+      "adjustmentMetres": -0.0,
+      "lowestEvaluatedZ": 0.0
+    },
+    {
+      "asset": "green_empty_rack",
+      "adjustmentMetres": -0.001000022515654564,
+      "lowestEvaluatedZ": 0.0
+    },
+    {
+      "asset": "low_pink_box_2",
+      "adjustmentMetres": 1.862645149230957e-08,
+      "lowestEvaluatedZ": 0.0
+    }
+  ],
+  "closure": "Independent critic required. These are executed edits, not accepted fidelity claims."
+}

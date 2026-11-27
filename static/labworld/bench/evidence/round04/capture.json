@@ -1,0 +1,2073 @@
+{
+  "renderer": "Actual Chromium browser WebGL screenshots",
+  "provenance": {
+    "round": "round04",
+    "glVendor": "Google Inc. (Mesa)",
+    "glRenderer": "ANGLE (Mesa, llvmpipe (LLVM 21.1.8 256 bits), OpenGL 4.5)",
+    "manifest": {
+      "schemaVersion": 1,
+      "sceneId": "paper-bench-107",
+      "round": "round04",
+      "coordinateSystem": "gltf-y-up",
+      "units": "metres",
+      "supportY": 0,
+      "supportBounds": {
+        "x": [
+          -1.325,
+          1.325
+        ],
+        "z": [
+          -1.03,
+          0.72
+        ]
+      },
+      "model": "bench.glb",
+      "sourceCamera": {
+        "id": "source",
+        "label": {
+          "en": "Source camera",
+          "zh": "原视频机位"
+        },
+        "position": [
+          6.938893903907228e-18,
+          1.1567175690240488,
+          0.22
+        ],
+        "target": [
+          -0.01573072558270009,
+          0.523824726084952,
+          -0.5540795783568442
+        ],
+        "verticalFovDeg": 50.87427560618683,
+        "aspect": 1.6
+      },
+      "cameraPresets": [
+        {
+          "id": "source",
+          "label": {
+            "en": "Source camera",
+            "zh": "原视频机位"
+          },
+          "position": [
+            6.938893903907228e-18,
+            1.1567175690240488,
+            0.22
+          ],
+          "target": [
+            -0.01573072558270009,
+            0.523824726084952,
+            -0.5540795783568442
+          ],
+          "verticalFovDeg": 50.87427560618683,
+          "aspect": 1.6
+        },
+        {
+          "id": "front_oblique",
+          "label": {
+            "en": "Front oblique",
+            "zh": "前方斜视"
+          },
+          "position": [
+            1.75,
+            1.28,
+            1.5
+          ],
+          "target": [
+            0,
+            0.3,
+            -0.53
+          ],
+          "verticalFovDeg": 42,
+          "aspect": 1.6
+        },
+        {
+          "id": "opposite_side",
+          "label": {
+            "en": "Opposite side",
+            "zh": "另一侧"
+          },
+          "position": [
+            -1.65,
+            1.02,
+            0.65
+          ],
+          "target": [
+            0.08,
+            0.27,
+            -0.64
+          ],
+          "verticalFovDeg": 48,
+          "aspect": 1.6
+        },
+        {
+          "id": "overhead_detail",
+          "label": {
+            "en": "Bench detail",
+            "zh": "台面俯视"
+          },
+          "position": [
+            0.14,
+            1.42,
+            -0.2
+          ],
+          "target": [
+            0.14,
+            0.025,
+            -0.69
+          ],
+          "verticalFovDeg": 43,
+          "aspect": 1.6
+        }
+      ],
+      "assets": [
+        {
+          "id": "tipbox_lavender",
+          "node": "obj_tipbox_lavender",
+          "label": {
+            "en": "Lavender tip box",
+            "zh": "紫色吸头盒"
+          },
+          "movable": true,
+          "joints": [
+            {
+              "node": "hinge_tipbox_lid",
+              "name": {
+                "en": "Open lid",
+                "zh": "开盖"
+              },
+              "axis": "x",
+              "min": -1.4835298641951802,
+              "max": 0,
+              "rest": 0,
+              "unit": "rad",
+              "mode": "rest-quaternion-times-delta",
+              "evidence": "Existing source-reviewed box hinge; approximate 85-degree display range."
+            }
+          ],
+          "position": [
+            0.0015104312915354967,
+            0,
+            -0.7227498888969421
+          ],
+          "bounds": {
+            "min": [
+              -0.048039671033620834,
+              0,
+              -0.7640745639801025
+            ],
+            "max": [
+              0.05108192190527916,
+              0.07635451853275299,
+              -0.6812759041786194
+            ]
+          },
+          "parts": [
+            "hinge_tipbox_lid",
+            "LavenderBoxLid",
+            "LavenderBoxBase",
+            "LavenderTipRack96"
+          ]
+        },
+        {
+          "id": "tipbox_gray",
+          "node": "obj_tipbox_gray",
+          "label": {
+            "en": "Gray tip box",
+            "zh": "灰色吸头盒"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.010334674268960953,
+            0,
+            -0.8735207319259644
+          ],
+          "bounds": {
+            "min": [
+              -0.037176456302404404,
+              -1.15415086838766e-05,
+              -0.9135189056396484
+            ],
+            "max": [
+              0.057835184037685394,
+              0.04002438485622406,
+              -0.8335348963737488
+            ]
+          },
+          "parts": [
+            "CenterGrayTipBox"
+          ]
+        },
+        {
+          "id": "tipbox_pink",
+          "node": "obj_tipbox_pink",
+          "label": {
+            "en": "Pink tip box",
+            "zh": "粉色吸头盒"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.37785208225250244,
+            0,
+            -0.9070000052452087
+          ],
+          "bounds": {
+            "min": [
+              0.3263520896434784,
+              0,
+              -0.940500020980835
+            ],
+            "max": [
+              0.4293520748615265,
+              0.03490000218153,
+              -0.8726000189781189
+            ]
+          },
+          "parts": [
+            "R04 pink box end",
+            "R04 pink box end.001",
+            "R04 pink box side",
+            "R04 pink box side.001",
+            "R04 pink box thin bottom",
+            "R04 pink front latch",
+            "R04 pink lid lip",
+            "R04 pink lid lip.001",
+            "R04 pink lid lip.002",
+            "R04 pink lid lip.003",
+            "R04 pink regular 96-hole insert",
+            "R04 pink thin transparent lid"
+          ]
+        },
+        {
+          "id": "green_rack",
+          "node": "obj_green_rack",
+          "label": {
+            "en": "Microtube rack (rear rows filled)",
+            "zh": "微量管架（后侧两排装管）"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.024534674361348152,
+            0,
+            -0.5863008499145508
+          ],
+          "bounds": {
+            "min": [
+              -0.056365326046943665,
+              0,
+              -0.6438388824462891
+            ],
+            "max": [
+              0.10543467104434967,
+              0.02531086839735508,
+              -0.5314008593559265
+            ]
+          },
+          "parts": [
+            "R03 open white microtube wall",
+            "R03 open white microtube wall.001",
+            "R03 open white microtube wall.002",
+            "R03 open white microtube wall.003",
+            "R03 open white microtube wall.004",
+            "R03 open white microtube wall.005",
+            "R03 open white microtube wall.006",
+            "R03 open white microtube wall.007",
+            "R03 open white microtube wall.008",
+            "R03 open white microtube wall.009",
+            "R03 open white microtube wall.010",
+            "R03 open white microtube wall.011",
+            "R03 open white microtube wall.012",
+            "R03 open white microtube wall.013",
+            "R03 open white microtube wall.014",
+            "R03 open white microtube wall.015",
+            "R03 open white microtube wall.016",
+            "R03 open white microtube wall.017",
+            "R03 open white microtube wall.018",
+            "R03 open white microtube wall.019",
+            "R03 rack bottom",
+            "R03 rack end wall",
+            "R03 rack end wall.001",
+            "R03 rack long wall",
+            "R03 rack long wall.001",
+            "R03 regular circular tube rim",
+            "R03 regular circular tube rim.001",
+            "R03 regular circular tube rim.002",
+            "R03 regular circular tube rim.003",
+            "R03 regular circular tube rim.004",
+            "R03 regular circular tube rim.005",
+            "R03 regular circular tube rim.006",
+            "R03 regular circular tube rim.007",
+            "R03 regular circular tube rim.008",
+            "R03 regular circular tube rim.009",
+            "R03 regular circular tube rim.010",
+            "R03 regular circular tube rim.011",
+            "R03 regular circular tube rim.012",
+            "R03 regular circular tube rim.013",
+            "R03 regular circular tube rim.014",
+            "R03 regular circular tube rim.015",
+            "R03 regular circular tube rim.016",
+            "R03 regular circular tube rim.017",
+            "R03 regular circular tube rim.018",
+            "R03 regular circular tube rim.019",
+            "R04 attached microtube lid hinge",
+            "R04 attached microtube lid hinge.001",
+            "R04 attached microtube lid hinge.002",
+            "R04 attached microtube lid hinge.003",
+            "R04 attached microtube lid hinge.004",
+            "R04 attached microtube lid hinge.005",
+            "R04 attached microtube lid hinge.006",
+            "R04 attached microtube lid hinge.007",
+            "R04 attached microtube lid hinge.008",
+            "R04 attached microtube lid hinge.009",
+            "R04 attached microtube lid hinge.010",
+            "R04 attached microtube lid hinge.011",
+            "R04 attached microtube lid hinge.012",
+            "R04 attached microtube lid hinge.013",
+            "R04 attached microtube lid hinge.014",
+            "R04 attached microtube lid hinge.015",
+            "R04 attached microtube lid hinge.016",
+            "R04 attached microtube lid hinge.017",
+            "R04 attached microtube lid hinge.018",
+            "R04 attached microtube lid hinge.019",
+            "R04 seamless flat round-well top",
+            "R04 thin attached microtube flip cap",
+            "R04 thin attached microtube flip cap.001",
+            "R04 thin attached microtube flip cap.002",
+            "R04 thin attached microtube flip cap.003",
+            "R04 thin attached microtube flip cap.004",
+            "R04 thin attached microtube flip cap.005",
+            "R04 thin attached microtube flip cap.006",
+            "R04 thin attached microtube flip cap.007",
+            "R04 thin attached microtube flip cap.008",
+            "R04 thin attached microtube flip cap.009",
+            "R04 thin attached microtube flip cap.010",
+            "R04 thin attached microtube flip cap.011",
+            "R04 thin attached microtube flip cap.012",
+            "R04 thin attached microtube flip cap.013",
+            "R04 thin attached microtube flip cap.014",
+            "R04 thin attached microtube flip cap.015",
+            "R04 thin attached microtube flip cap.016",
+            "R04 thin attached microtube flip cap.017",
+            "R04 thin attached microtube flip cap.018",
+            "R04 thin attached microtube flip cap.019"
+          ]
+        },
+        {
+          "id": "orange_rack",
+          "node": "obj_orange_rack",
+          "label": {
+            "en": "Conical tubes and orange rack",
+            "zh": "锥形管与橙色管架"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.557624876499176,
+            0,
+            -0.7369879484176636
+          ],
+          "bounds": {
+            "min": [
+              0.48562484979629517,
+              0.001499999314546585,
+              -0.8399879336357117
+            ],
+            "max": [
+              0.6296249032020569,
+              0.1290000081062317,
+              -0.6339879631996155
+            ]
+          },
+          "parts": [
+            "Blue cap",
+            "Blue cap.001",
+            "Blue cap.002",
+            "Blue cap.003",
+            "Blue cap.004",
+            "Blue cap.005",
+            "Blue cap.006",
+            "Blue cap.007",
+            "Blue cap.008",
+            "Blue cap.009",
+            "Blue cap.010",
+            "Blue cap.011",
+            "Blue cap.012",
+            "Blue cap.013",
+            "Conical tube taper",
+            "Conical tube taper.001",
+            "Conical tube taper.002",
+            "Conical tube taper.003",
+            "Conical tube taper.004",
+            "Conical tube taper.005",
+            "Conical tube taper.006",
+            "Conical tube taper.007",
+            "Conical tube taper.008",
+            "Conical tube taper.009",
+            "Conical tube taper.010",
+            "Conical tube taper.011",
+            "Conical tube taper.012",
+            "Conical tube taper.013",
+            "Conical tube taper.014",
+            "Conical tube taper.015",
+            "Conical tube taper.016",
+            "Conical tube taper.017",
+            "Conical tube transparent body",
+            "Conical tube transparent body.001",
+            "Conical tube transparent body.002",
+            "Conical tube transparent body.003",
+            "Conical tube transparent body.004",
+            "Conical tube transparent body.005",
+            "Conical tube transparent body.006",
+            "Conical tube transparent body.007",
+            "Conical tube transparent body.008",
+            "Conical tube transparent body.009",
+            "Conical tube transparent body.010",
+            "Conical tube transparent body.011",
+            "Conical tube transparent body.012",
+            "Conical tube transparent body.013",
+            "Conical tube transparent body.014",
+            "Conical tube transparent body.015",
+            "Conical tube transparent body.016",
+            "Conical tube transparent body.017",
+            "Orange cap",
+            "Orange cap.001",
+            "Orange cap.002",
+            "Orange cap.003",
+            "Orange rack cross divider",
+            "Orange rack cross divider.001",
+            "Orange rack cross divider.002",
+            "Orange rack cross divider.003",
+            "Orange rack cross divider.004",
+            "Orange rack cross divider.005",
+            "Orange rack cross divider.006",
+            "Orange rack cross divider.007",
+            "Orange rack cross divider.008",
+            "Orange rack cross divider.009",
+            "Orange rack cross divider.010",
+            "Orange rack cross divider.011",
+            "Orange rack cross divider.012",
+            "Orange rack cross divider.013",
+            "Orange rack divider",
+            "Orange rack divider.001",
+            "Orange rack divider.002",
+            "Orange rack divider.003",
+            "Orange rack divider.004",
+            "Orange rack divider.005",
+            "Orange rack divider.006",
+            "Orange rack divider.007",
+            "Orange rack end rail",
+            "Orange rack end rail.001",
+            "Orange rack end rail.002",
+            "Orange rack end rail.003",
+            "Orange rack side rail",
+            "Orange rack side rail.001",
+            "Orange rack side rail.002",
+            "Orange rack side rail.003",
+            "Orange rack upright",
+            "Orange rack upright.001",
+            "Orange rack upright.002",
+            "Orange rack upright.003",
+            "R03 partial conical tube label band",
+            "R03 partial conical tube label band.001",
+            "R03 partial conical tube label band.002",
+            "R03 partial conical tube label band.003",
+            "R03 partial conical tube label band.004",
+            "R03 partial conical tube label band.005",
+            "R03 partial conical tube label band.006"
+          ]
+        },
+        {
+          "id": "pipette_1",
+          "node": "obj_pipette_1",
+          "label": {
+            "en": "Pipette 1",
+            "zh": "移液器 1"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.1775427609682083,
+            -0.005499997176229954,
+            -0.6213071942329407
+          ],
+          "bounds": {
+            "min": [
+              0.16751453280448914,
+              3.976269313810121e-11,
+              -0.7274239659309387
+            ],
+            "max": [
+              0.20158636569976807,
+              0.01915000192821026,
+              -0.5152485966682434
+            ]
+          },
+          "parts": [
+            "R03 attached pipette finger rest",
+            "R03 connected plunger stem",
+            "R03 pipette collar",
+            "R03 pipette handle",
+            "R03 pipette lower shoulder",
+            "R03 pipette volume window",
+            "R03 short plastic nozzle",
+            "R03 tip ejector guide",
+            "R03 white pipette shaft",
+            "R03 yellow plunger"
+          ]
+        },
+        {
+          "id": "pipette_2",
+          "node": "obj_pipette_2",
+          "label": {
+            "en": "Pipette 2",
+            "zh": "移液器 2"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.2491670548915863,
+            -0.005499997176229954,
+            -0.6285004615783691
+          ],
+          "bounds": {
+            "min": [
+              0.23349782824516296,
+              -5.5640325680172964e-11,
+              -0.7398926019668579
+            ],
+            "max": [
+              0.2803400158882141,
+              0.01915000192821026,
+              -0.5175338983535767
+            ]
+          },
+          "parts": [
+            "R03 attached pipette finger rest.001",
+            "R03 connected plunger stem.001",
+            "R03 dark plunger",
+            "R03 pipette collar.001",
+            "R03 pipette handle.001",
+            "R03 pipette lower shoulder.001",
+            "R03 pipette volume window.001",
+            "R03 short plastic nozzle.001",
+            "R03 tip ejector guide.001",
+            "R03 white pipette shaft.001"
+          ]
+        },
+        {
+          "id": "pipette_3",
+          "node": "obj_pipette_3",
+          "label": {
+            "en": "Pipette 3",
+            "zh": "移液器 3"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.31438419222831726,
+            -0.005499997176229954,
+            -0.6168946623802185
+          ],
+          "bounds": {
+            "min": [
+              0.29784154891967773,
+              -5.192463126135749e-11,
+              -0.7280413508415222
+            ],
+            "max": [
+              0.34627479314804077,
+              0.01915000192821026,
+              -0.5062122344970703
+            ]
+          },
+          "parts": [
+            "R03 attached pipette finger rest.002",
+            "R03 connected plunger stem.002",
+            "R03 pipette collar.002",
+            "R03 pipette handle.002",
+            "R03 pipette lower shoulder.002",
+            "R03 pipette volume window.002",
+            "R03 short plastic nozzle.002",
+            "R03 tip ejector guide.002",
+            "R03 white pipette shaft.002",
+            "R03 yellow plunger.001"
+          ]
+        },
+        {
+          "id": "heater",
+          "node": "obj_heater",
+          "label": {
+            "en": "Dry block heater",
+            "zh": "干式恒温器"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.5963117480278015,
+            0,
+            -0.7035567760467529
+          ],
+          "bounds": {
+            "min": [
+              -0.771812379360199,
+              2.696160663617775e-05,
+              -0.8669604063034058
+            ],
+            "max": [
+              -0.42081719636917114,
+              0.16012032330036163,
+              -0.5401449203491211
+            ]
+          },
+          "parts": [
+            "DryBlockHeater"
+          ]
+        },
+        {
+          "id": "monitor",
+          "node": "obj_monitor",
+          "label": {
+            "en": "Monitor",
+            "zh": "显示器"
+          },
+          "movable": false,
+          "joints": [],
+          "position": [
+            0.9099012613296509,
+            0,
+            -0.8017939329147339
+          ],
+          "bounds": {
+            "min": [
+              0.7014068961143494,
+              0,
+              -0.8992695808410645
+            ],
+            "max": [
+              1.1183956861495972,
+              0.36000001430511475,
+              -0.7043182849884033
+            ]
+          },
+          "parts": [
+            "Monitor bezel",
+            "Monitor foot",
+            "Monitor LCD",
+            "Monitor stand"
+          ]
+        },
+        {
+          "id": "laptop",
+          "node": "obj_laptop",
+          "label": {
+            "en": "Keyboard and PC base",
+            "zh": "键盘与电脑底座"
+          },
+          "movable": false,
+          "joints": [],
+          "position": [
+            0.8328666687011719,
+            0.0005000000819563866,
+            -0.5798435807228088
+          ],
+          "bounds": {
+            "min": [
+              0.6778666973114014,
+              0.0005000000819563866,
+              -0.650307834148407
+            ],
+            "max": [
+              0.9878666400909424,
+              0.030000001192092896,
+              -0.4985077977180481
+            ]
+          },
+          "parts": [
+            "Laptop key 0.0",
+            "Laptop key 0.1",
+            "Laptop key 0.10",
+            "Laptop key 0.11",
+            "Laptop key 0.2",
+            "Laptop key 0.3",
+            "Laptop key 0.4",
+            "Laptop key 0.5",
+            "Laptop key 0.6",
+            "Laptop key 0.7",
+            "Laptop key 0.8",
+            "Laptop key 0.9",
+            "Laptop key 1.0",
+            "Laptop key 1.1",
+            "Laptop key 1.10",
+            "Laptop key 1.11",
+            "Laptop key 1.2",
+            "Laptop key 1.3",
+            "Laptop key 1.4",
+            "Laptop key 1.5",
+            "Laptop key 1.6",
+            "Laptop key 1.7",
+            "Laptop key 1.8",
+            "Laptop key 1.9",
+            "Laptop key 2.0",
+            "Laptop key 2.1",
+            "Laptop key 2.10",
+            "Laptop key 2.11",
+            "Laptop key 2.2",
+            "Laptop key 2.3",
+            "Laptop key 2.4",
+            "Laptop key 2.5",
+            "Laptop key 2.6",
+            "Laptop key 2.7",
+            "Laptop key 2.8",
+            "Laptop key 2.9",
+            "Laptop key 3.0",
+            "Laptop key 3.1",
+            "Laptop key 3.10",
+            "Laptop key 3.11",
+            "Laptop key 3.2",
+            "Laptop key 3.3",
+            "Laptop key 3.4",
+            "Laptop key 3.5",
+            "Laptop key 3.6",
+            "Laptop key 3.7",
+            "Laptop key 3.8",
+            "Laptop key 3.9",
+            "Laptop key 4.0",
+            "Laptop key 4.1",
+            "Laptop key 4.10",
+            "Laptop key 4.11",
+            "Laptop key 4.2",
+            "Laptop key 4.3",
+            "Laptop key 4.4",
+            "Laptop key 4.5",
+            "Laptop key 4.6",
+            "Laptop key 4.7",
+            "Laptop key 4.8",
+            "Laptop key 4.9",
+            "Laptop keyboard base"
+          ]
+        },
+        {
+          "id": "disposable_tip_1",
+          "node": "obj_disposable_tip_1",
+          "label": {
+            "en": "Disposable tip 1",
+            "zh": "散放吸头 1"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.6452646255493164,
+            0.0013999051880091429,
+            -0.8106414675712585
+          ],
+          "bounds": {
+            "min": [
+              -0.6539964079856873,
+              0.00139990309253335,
+              -0.8261303305625916
+            ],
+            "max": [
+              -0.6365328431129456,
+              0.004600019659847021,
+              -0.7951526045799255
+            ]
+          },
+          "parts": [
+            "Loose disposable tip 0"
+          ]
+        },
+        {
+          "id": "disposable_tip_2",
+          "node": "obj_disposable_tip_2",
+          "label": {
+            "en": "Disposable tip 2",
+            "zh": "散放吸头 2"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.6148700714111328,
+            0.0014000203227624297,
+            -0.8663407564163208
+          ],
+          "bounds": {
+            "min": [
+              -0.6218516826629639,
+              0.0014000203227624297,
+              -0.8775119185447693
+            ],
+            "max": [
+              -0.6078884601593018,
+              0.00460002152249217,
+              -0.8551695942878723
+            ]
+          },
+          "parts": [
+            "Loose disposable tip 1"
+          ]
+        },
+        {
+          "id": "disposable_tip_3",
+          "node": "obj_disposable_tip_3",
+          "label": {
+            "en": "Disposable tip 3",
+            "zh": "散放吸头 3"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.6820952892303467,
+            0.0014000204391777515,
+            -0.7212483286857605
+          ],
+          "bounds": {
+            "min": [
+              -0.6926097869873047,
+              0.0014000204391777515,
+              -0.7230609655380249
+            ],
+            "max": [
+              -0.6715807914733887,
+              0.00460002152249217,
+              -0.7194356918334961
+            ]
+          },
+          "parts": [
+            "Loose disposable tip 2"
+          ]
+        },
+        {
+          "id": "disposable_tip_4",
+          "node": "obj_disposable_tip_4",
+          "label": {
+            "en": "Disposable tip 4",
+            "zh": "散放吸头 4"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.26544684171676636,
+            0.0014000185765326023,
+            -0.6434643268585205
+          ],
+          "bounds": {
+            "min": [
+              0.26145729422569275,
+              0.0014000185765326023,
+              -0.6583725810050964
+            ],
+            "max": [
+              0.26943638920783997,
+              0.0046000233851373196,
+              -0.6285560727119446
+            ]
+          },
+          "parts": [
+            "Loose disposable tip 3"
+          ]
+        },
+        {
+          "id": "disposable_tip_5",
+          "node": "obj_disposable_tip_5",
+          "label": {
+            "en": "Disposable tip 5",
+            "zh": "散放吸头 5"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.572360634803772,
+            0.0014000203227624297,
+            -0.5631141662597656
+          ],
+          "bounds": {
+            "min": [
+              0.561909556388855,
+              0.0014000203227624297,
+              -0.5703394412994385
+            ],
+            "max": [
+              0.582811713218689,
+              0.00460002152249217,
+              -0.5558888912200928
+            ]
+          },
+          "parts": [
+            "Loose disposable tip 4"
+          ]
+        },
+        {
+          "id": "storage_box_1",
+          "node": "obj_storage_box_1",
+          "label": {
+            "en": "Storage box 1",
+            "zh": "后侧储物盒 1"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.5160480737686157,
+            0,
+            -0.9059948921203613
+          ],
+          "bounds": {
+            "min": [
+              0.4600480794906616,
+              0,
+              -0.9529948830604553
+            ],
+            "max": [
+              0.5720480680465698,
+              0.05290000140666962,
+              -0.8574948906898499
+            ]
+          },
+          "parts": [
+            "R03 stacked box 1 bottom",
+            "R03 stacked box 1 end",
+            "R03 stacked box 1 end.001",
+            "R03 stacked box 1 insert divider",
+            "R03 stacked box 1 insert divider.001",
+            "R03 stacked box 1 insert divider.002",
+            "R03 stacked box 1 insert divider.003",
+            "R03 stacked box 1 insert divider.004",
+            "R03 stacked box 1 insert divider.005",
+            "R03 stacked box 1 insert divider.006",
+            "R03 stacked box 1 insert divider.007",
+            "R03 stacked box 1 inset tray",
+            "R03 stacked box 1 lid lip",
+            "R03 stacked box 1 lid lip.001",
+            "R03 stacked box 1 lid lip.002",
+            "R03 stacked box 1 lid lip.003",
+            "R03 stacked box 1 small front latch",
+            "R03 stacked box 1 thin clear lid",
+            "R03 stacked box 1 wall",
+            "R03 stacked box 1 wall.001"
+          ]
+        },
+        {
+          "id": "storage_box_2",
+          "node": "obj_storage_box_2",
+          "label": {
+            "en": "Storage box 2",
+            "zh": "后侧储物盒 2"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.5160480737686157,
+            0.05299999937415123,
+            -0.9059948921203613
+          ],
+          "bounds": {
+            "min": [
+              0.4600480794906616,
+              0.05299999937415123,
+              -0.9529948830604553
+            ],
+            "max": [
+              0.5720480680465698,
+              0.10589999705553055,
+              -0.8574948906898499
+            ]
+          },
+          "parts": [
+            "R03 stacked box 2 bottom",
+            "R03 stacked box 2 end",
+            "R03 stacked box 2 end.001",
+            "R03 stacked box 2 insert divider",
+            "R03 stacked box 2 insert divider.001",
+            "R03 stacked box 2 insert divider.002",
+            "R03 stacked box 2 insert divider.003",
+            "R03 stacked box 2 insert divider.004",
+            "R03 stacked box 2 insert divider.005",
+            "R03 stacked box 2 insert divider.006",
+            "R03 stacked box 2 insert divider.007",
+            "R03 stacked box 2 inset tray",
+            "R03 stacked box 2 lid lip",
+            "R03 stacked box 2 lid lip.001",
+            "R03 stacked box 2 lid lip.002",
+            "R03 stacked box 2 lid lip.003",
+            "R03 stacked box 2 small front latch",
+            "R03 stacked box 2 thin clear lid",
+            "R03 stacked box 2 wall",
+            "R03 stacked box 2 wall.001"
+          ]
+        },
+        {
+          "id": "storage_box_3",
+          "node": "obj_storage_box_3",
+          "label": {
+            "en": "Storage box 3",
+            "zh": "后侧储物盒 3"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.5160480737686157,
+            0.10599999874830246,
+            -0.9059948921203613
+          ],
+          "bounds": {
+            "min": [
+              0.4600480794906616,
+              0.10599999874830246,
+              -0.9529948830604553
+            ],
+            "max": [
+              0.5720480680465698,
+              0.15889999270439148,
+              -0.8574948906898499
+            ]
+          },
+          "parts": [
+            "R03 stacked box 3 bottom",
+            "R03 stacked box 3 end",
+            "R03 stacked box 3 end.001",
+            "R03 stacked box 3 insert divider",
+            "R03 stacked box 3 insert divider.001",
+            "R03 stacked box 3 insert divider.002",
+            "R03 stacked box 3 insert divider.003",
+            "R03 stacked box 3 insert divider.004",
+            "R03 stacked box 3 insert divider.005",
+            "R03 stacked box 3 insert divider.006",
+            "R03 stacked box 3 insert divider.007",
+            "R03 stacked box 3 inset tray",
+            "R03 stacked box 3 lid lip",
+            "R03 stacked box 3 lid lip.001",
+            "R03 stacked box 3 lid lip.002",
+            "R03 stacked box 3 lid lip.003",
+            "R03 stacked box 3 small front latch",
+            "R03 stacked box 3 thin clear lid",
+            "R03 stacked box 3 wall",
+            "R03 stacked box 3 wall.001"
+          ]
+        },
+        {
+          "id": "green_empty_rack",
+          "node": "obj_green_empty_rack",
+          "label": {
+            "en": "Empty green tube rack",
+            "zh": "绿色空试管架"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.3964651823043823,
+            0,
+            -0.8004584312438965
+          ],
+          "bounds": {
+            "min": [
+              0.3183874785900116,
+              0,
+              -0.8619759678840637
+            ],
+            "max": [
+              0.47454288601875305,
+              0.03400000184774399,
+              -0.7389408946037292
+            ]
+          },
+          "parts": [
+            "R04 broad green end panel",
+            "R04 broad green end panel.001",
+            "R04 broad green side panel",
+            "R04 broad green side panel.001",
+            "R04 rack cross insert",
+            "R04 rack cross insert.001",
+            "R04 rack cross insert.002",
+            "R04 rack cross insert.003",
+            "R04 rack cross insert.004",
+            "R04 rack cross insert.005",
+            "R04 rack longitudinal insert",
+            "R04 rack longitudinal insert.001",
+            "R04 rack longitudinal insert.002",
+            "R04 rack longitudinal insert.003"
+          ]
+        },
+        {
+          "id": "cardboard_tray",
+          "node": "obj_cardboard_tray",
+          "label": {
+            "en": "Open cardboard tray",
+            "zh": "开放纸托盒"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.8659023642539978,
+            -2.421438694000244e-08,
+            -0.8368717432022095
+          ],
+          "bounds": {
+            "min": [
+              -0.9930046200752258,
+              -2.421438694000244e-08,
+              -0.9469521045684814
+            ],
+            "max": [
+              -0.7388001084327698,
+              0.07999997586011887,
+              -0.7267913818359375
+            ]
+          },
+          "parts": [
+            "Cardboard tray bottom",
+            "Cardboard tray high back",
+            "Cardboard tray low front",
+            "Cardboard tray side",
+            "Cardboard tray side.001"
+          ]
+        },
+        {
+          "id": "left_yellow_holder",
+          "node": "obj_left_yellow_holder",
+          "label": {
+            "en": "Yellow holder",
+            "zh": "黄色小架"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -0.9598737359046936,
+            -4.470348358154297e-08,
+            -0.6683052778244019
+          ],
+          "bounds": {
+            "min": [
+              -1.0300041437149048,
+              -1.786462962627411e-05,
+              -0.7134636044502258
+            ],
+            "max": [
+              -0.8895609378814697,
+              0.04511294886469841,
+              -0.6230717301368713
+            ]
+          },
+          "parts": [
+            "left_yellow_holder"
+          ]
+        },
+        {
+          "id": "left_orange_holder",
+          "node": "obj_left_orange_holder",
+          "label": {
+            "en": "Orange holder",
+            "zh": "橙色小架"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            -1.016875982284546,
+            7.450580596923828e-09,
+            -0.7531890869140625
+          ],
+          "bounds": {
+            "min": [
+              -1.0569820404052734,
+              -2.932734787464142e-05,
+              -0.7847656607627869
+            ],
+            "max": [
+              -0.9766325950622559,
+              0.0402219220995903,
+              -0.7215209007263184
+            ]
+          },
+          "parts": [
+            "left_orange_holder"
+          ]
+        },
+        {
+          "id": "clear_box",
+          "node": "obj_clear_box",
+          "label": {
+            "en": "Clear ribbed box",
+            "zh": "透明肋纹盒"
+          },
+          "movable": true,
+          "joints": [
+            {
+              "node": "hinge_clear_box_lid",
+              "name": {
+                "en": "Lid (illustrative)",
+                "zh": "盒盖（示意）"
+              },
+              "axis": "x",
+              "min": 0,
+              "max": 2.007128639793479,
+              "rest": 0,
+              "unit": "rad",
+              "mode": "rest-quaternion-times-delta",
+              "evidence": "Source-visible opened lid; range is an illustrative return to closed pose, not measured."
+            }
+          ],
+          "position": [
+            0.5544679760932922,
+            -2.421438694000244e-08,
+            -0.4919898211956024
+          ],
+          "bounds": {
+            "min": [
+              0.49446797370910645,
+              -2.421438694000244e-08,
+              -0.5812495946884155
+            ],
+            "max": [
+              0.614467978477478,
+              0.14096838235855103,
+              -0.4439898133277893
+            ]
+          },
+          "parts": [
+            "Clear box end",
+            "Clear box end rib",
+            "Clear box end rib.001",
+            "Clear box end rib.002",
+            "Clear box end rib.003",
+            "Clear box end rib.004",
+            "Clear box end rib.005",
+            "Clear box end rib.006",
+            "Clear box end rib.007",
+            "Clear box end rib.008",
+            "Clear box end rib.009",
+            "Clear box end rib.010",
+            "Clear box end rib.011",
+            "Clear box end rib.012",
+            "Clear box end rib.013",
+            "Clear box end rib.014",
+            "Clear box end rib.015",
+            "Clear box end rib.016",
+            "Clear box end rib.017",
+            "Clear box end rib.018",
+            "Clear box end rib.019",
+            "Clear box end rib.020",
+            "Clear box end rib.021",
+            "Clear box end rib.022",
+            "Clear box end rib.023",
+            "Clear box end rib.024",
+            "Clear box end rib.025",
+            "Clear box end rib.026",
+            "Clear box end rib.027",
+            "Clear box end rib.028",
+            "Clear box end rib.029",
+            "Clear box end.001",
+            "Clear box side",
+            "Clear box side.001",
+            "Clear box thin base",
+            "Clear box wall rib",
+            "Clear box wall rib.001",
+            "Clear box wall rib.002",
+            "Clear box wall rib.003",
+            "Clear box wall rib.004",
+            "Clear box wall rib.005",
+            "Clear box wall rib.006",
+            "Clear box wall rib.007",
+            "Clear box wall rib.008",
+            "Clear box wall rib.009",
+            "Clear box wall rib.010",
+            "Clear box wall rib.011",
+            "Clear box wall rib.012",
+            "Clear box wall rib.013",
+            "Clear box wall rib.014",
+            "Clear box wall rib.015",
+            "Clear box wall rib.016",
+            "Clear box wall rib.017",
+            "Clear box wall rib.018",
+            "Clear box wall rib.019",
+            "Clear box wall rib.020",
+            "Clear box wall rib.021",
+            "Clear box wall rib.022",
+            "Clear box wall rib.023",
+            "Clear box wall rib.024",
+            "Clear box wall rib.025",
+            "hinge_clear_box_lid",
+            "Clear box lid edge",
+            "Clear box lid edge.001",
+            "Clear box lid edge.002",
+            "Clear box lid edge.003",
+            "Clear box lid panel"
+          ]
+        },
+        {
+          "id": "beaker",
+          "node": "obj_beaker",
+          "label": {
+            "en": "Tapered plastic beaker",
+            "zh": "带嘴塑料烧杯"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.17723804712295532,
+            0,
+            -0.805809497833252
+          ],
+          "bounds": {
+            "min": [
+              0.1142391636967659,
+              0.0020000000949949026,
+              -0.8608095049858093
+            ],
+            "max": [
+              0.23223727941513062,
+              0.1410512924194336,
+              -0.7508094906806946
+            ]
+          },
+          "parts": [
+            "Beaker tapered wall and pouring lip",
+            "Beaker upper rim"
+          ]
+        },
+        {
+          "id": "white_divider",
+          "node": "obj_white_divider",
+          "label": {
+            "en": "Bench divider",
+            "zh": "实验台隔板"
+          },
+          "movable": false,
+          "joints": [],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "bounds": {
+            "min": [
+              0.6291496753692627,
+              0,
+              -0.9740718007087708
+            ],
+            "max": [
+              0.643149733543396,
+              0.14499999582767487,
+              -0.5499181151390076
+            ]
+          },
+          "parts": [
+            "White bench divider"
+          ]
+        },
+        {
+          "id": "low_pink_box_2",
+          "node": "obj_low_pink_box_2",
+          "label": {
+            "en": "Second low pink tip box",
+            "zh": "第二个低粉色吸头盒"
+          },
+          "movable": true,
+          "joints": [],
+          "position": [
+            0.3879240155220032,
+            0,
+            -0.984917402267456
+          ],
+          "bounds": {
+            "min": [
+              0.3339240252971649,
+              0,
+              -1.024917483329773
+            ],
+            "max": [
+              0.44192400574684143,
+              0.03790000081062317,
+              -0.9434173703193665
+            ]
+          },
+          "parts": [
+            "R03 low pink box bottom",
+            "R03 low pink box end",
+            "R03 low pink box end.001",
+            "R03 low pink box insert divider",
+            "R03 low pink box insert divider.001",
+            "R03 low pink box insert divider.002",
+            "R03 low pink box insert divider.003",
+            "R03 low pink box insert divider.004",
+            "R03 low pink box insert divider.005",
+            "R03 low pink box insert divider.006",
+            "R03 low pink box insert divider.007",
+            "R03 low pink box inset tray",
+            "R03 low pink box lid lip",
+            "R03 low pink box lid lip.001",
+            "R03 low pink box lid lip.002",
+            "R03 low pink box lid lip.003",
+            "R03 low pink box small front latch",
+            "R03 low pink box thin clear lid",
+            "R03 low pink box wall",
+            "R03 low pink box wall.001"
+          ]
+        }
+      ],
+      "scope": {
+        "scene": "Paper Bench 8 pipetting workstation, episode 107",
+        "people": false,
+        "hands": false,
+        "robotArms": false,
+        "physics": "Illustrative object movement and existing tip-box hinge only; not rigid-body or fluid simulation."
+      },
+      "limitations": [
+        "Single-view dimensions and occluded structure remain approximate.",
+        "Paper Bench 8 only. No people, hands or robot arms.",
+        "Manufactured geometry does not certify exact product identity.",
+        "Shelf package backs, full cable routes and exact tube loading are unverified.",
+        "Two lids have illustrative limits; no rigid-body or fluid simulation."
+      ],
+      "stats": {
+        "bytes": 14972424,
+        "meshCount": 702,
+        "polygonCount": 178466,
+        "interactiveAssets": 27
+      }
+    }
+  },
+  "errors": [],
+  "cameras": [
+    {
+      "requested": {
+        "name": "source",
+        "preset": "source"
+      },
+      "actual": {
+        "position": [
+          6.938893903907228e-18,
+          1.1567175690240488,
+          0.21999999999999997
+        ],
+        "quaternion": [
+          -0.3359592967646888,
+          0.009568789837472585,
+          0.003413304090679138,
+          0.9418217127108542
+        ],
+        "fov": 50.87427560618683,
+        "aspect": 1.6
+      },
+      "file": "source.png"
+    },
+    {
+      "requested": {
+        "name": "central_close",
+        "position": [
+          0.36,
+          0.58,
+          -0.13
+        ],
+        "target": [
+          0.1,
+          0.035,
+          -0.72
+        ],
+        "fov": 48
+      },
+      "actual": {
+        "position": [
+          0.36,
+          0.58,
+          -0.13
+        ],
+        "quaternion": [
+          -0.33634576737247085,
+          0.19349639738554406,
+          0.07082408605708904,
+          0.9189203544397182
+        ],
+        "fov": 48,
+        "aspect": 1.6
+      },
+      "file": "central_close.png"
+    },
+    {
+      "requested": {
+        "name": "right_cluster",
+        "position": [
+          0.94,
+          0.49,
+          -0.12
+        ],
+        "target": [
+          0.44,
+          0.11,
+          -0.79
+        ],
+        "fov": 48
+      },
+      "actual": {
+        "position": [
+          0.94,
+          0.48999999999999994,
+          -0.11999999999999988
+        ],
+        "quaternion": [
+          -0.20091540008431677,
+          0.3079511375647845,
+          0.06670487414432141,
+          0.9275502997934422
+        ],
+        "fov": 48,
+        "aspect": 1.6
+      },
+      "file": "right_cluster.png"
+    },
+    {
+      "requested": {
+        "name": "heater_low_left",
+        "position": [
+          -1.02,
+          0.32,
+          -0.2
+        ],
+        "target": [
+          -0.59,
+          0.075,
+          -0.7
+        ],
+        "fov": 46
+      },
+      "actual": {
+        "position": [
+          -1.02,
+          0.32000000000000006,
+          -0.20000000000000007
+        ],
+        "quaternion": [
+          -0.16587809549060126,
+          -0.3422323886415436,
+          -0.061517428496825295,
+          0.9228093278636993
+        ],
+        "fov": 46,
+        "aspect": 1.6
+      },
+      "file": "heater_low_left.png"
+    },
+    {
+      "requested": {
+        "name": "wall_and_shelf",
+        "position": [
+          -0.5,
+          0.7,
+          0.36
+        ],
+        "target": [
+          0.02,
+          0.58,
+          -0.91
+        ],
+        "fov": 59
+      },
+      "actual": {
+        "position": [
+          -0.5,
+          0.7,
+          0.36
+        ],
+        "quaternion": [
+          -0.04277593864521633,
+          -0.19290856844364543,
+          -0.008418121993259274,
+          0.9802477434384385
+        ],
+        "fov": 59,
+        "aspect": 1.6
+      },
+      "file": "wall_and_shelf.png"
+    },
+    {
+      "requested": {
+        "name": "fresh_tipbox_side",
+        "position": [
+          -0.32,
+          0.27,
+          -0.37
+        ],
+        "target": [
+          0.045,
+          0.055,
+          -0.73
+        ],
+        "fov": 42
+      },
+      "actual": {
+        "position": [
+          -0.32,
+          0.27,
+          -0.37
+        ],
+        "quaternion": [
+          -0.18197146585205456,
+          -0.37828605248635605,
+          -0.07611123958628213,
+          0.9044297249198434
+        ],
+        "fov": 42,
+        "aspect": 1.6
+      },
+      "file": "fresh_tipbox_side.png"
+    },
+    {
+      "requested": {
+        "name": "fresh_right_top",
+        "position": [
+          0.42,
+          0.85,
+          -0.5
+        ],
+        "target": [
+          0.43,
+          0.03,
+          -0.74
+        ],
+        "fov": 45
+      },
+      "actual": {
+        "position": [
+          0.42,
+          0.85,
+          -0.5000000000000002
+        ],
+        "quaternion": [
+          -0.5994018536399015,
+          -0.01666313445262231,
+          -0.012482123378570902,
+          0.8001774518187988
+        ],
+        "fov": 45,
+        "aspect": 1.6
+      },
+      "file": "fresh_right_top.png"
+    },
+    {
+      "requested": {
+        "name": "r02_rack_gap",
+        "position": [
+          0.75,
+          0.24,
+          -0.36
+        ],
+        "target": [
+          0.4,
+          0.08,
+          -0.72
+        ],
+        "fov": 40
+      },
+      "actual": {
+        "position": [
+          0.75,
+          0.24,
+          -0.36000000000000004
+        ],
+        "quaternion": [
+          -0.14235032582002843,
+          0.3717022649370293,
+          0.05779244616268737,
+          0.9155511149827448
+        ],
+        "fov": 40,
+        "aspect": 1.6
+      },
+      "file": "r02_rack_gap.png"
+    },
+    {
+      "requested": {
+        "name": "r02_heater_front",
+        "position": [
+          -0.58,
+          0.22,
+          -0.34
+        ],
+        "target": [
+          -0.58,
+          0.07,
+          -0.7
+        ],
+        "fov": 38
+      },
+      "actual": {
+        "position": [
+          -0.5800000000000001,
+          0.22,
+          -0.3400000000000002
+        ],
+        "quaternion": [
+          -0.19611613513818407,
+          0,
+          0,
+          0.9805806756909203
+        ],
+        "fov": 38,
+        "aspect": 1.6
+      },
+      "file": "r02_heater_front.png"
+    },
+    {
+      "requested": {
+        "name": "r02_microtube_top",
+        "position": [
+          -0.12,
+          0.46,
+          -0.4
+        ],
+        "target": [
+          0.025,
+          0.025,
+          -0.58
+        ],
+        "fov": 36
+      },
+      "actual": {
+        "position": [
+          -0.12000000000000001,
+          0.46,
+          -0.4
+        ],
+        "quaternion": [
+          -0.4858282188879462,
+          -0.28507039520904326,
+          -0.1713415163750994,
+          0.8082993852984222
+        ],
+        "fov": 36,
+        "aspect": 1.6
+      },
+      "file": "r02_microtube_top.png"
+    },
+    {
+      "requested": {
+        "name": "r03_pipette_oblique",
+        "position": [
+          0.12,
+          0.28,
+          -0.35
+        ],
+        "target": [
+          0.26,
+          0.025,
+          -0.62
+        ],
+        "fov": 35
+      },
+      "actual": {
+        "position": [
+          0.12,
+          0.28,
+          -0.35
+        ],
+        "quaternion": [
+          -0.3321058710952247,
+          -0.22263121731818464,
+          -0.080981944598525,
+          0.9130076429628323
+        ],
+        "fov": 35,
+        "aspect": 1.6
+      },
+      "file": "r03_pipette_oblique.png"
+    },
+    {
+      "requested": {
+        "name": "r03_rear_boxes_side",
+        "position": [
+          0.15,
+          0.25,
+          -0.63
+        ],
+        "target": [
+          0.43,
+          0.13,
+          -0.88
+        ],
+        "fov": 44
+      },
+      "actual": {
+        "position": [
+          0.15000000000000002,
+          0.24999999999999997,
+          -0.6300000000000001
+        ],
+        "quaternion": [
+          -0.14063984793632017,
+          -0.40376593311187264,
+          -0.06296972767824657,
+          0.9017917264129646
+        ],
+        "fov": 44,
+        "aspect": 1.6
+      },
+      "file": "r03_rear_boxes_side.png"
+    },
+    {
+      "requested": {
+        "name": "r03_heater_right",
+        "position": [
+          -0.28,
+          0.23,
+          -0.45
+        ],
+        "target": [
+          -0.59,
+          0.08,
+          -0.73
+        ],
+        "fov": 44
+      },
+      "actual": {
+        "position": [
+          -0.28,
+          0.23000000000000007,
+          -0.45
+        ],
+        "quaternion": [
+          -0.1567446263169681,
+          0.4000087321287136,
+          0.06964111742637381,
+          0.900318971867826
+        ],
+        "fov": 44,
+        "aspect": 1.6
+      },
+      "file": "r03_heater_right.png"
+    },
+    {
+      "requested": {
+        "name": "r03_shelf_close",
+        "position": [
+          0.16,
+          1.04,
+          -0.21
+        ],
+        "target": [
+          -0.1,
+          0.91,
+          -1.02
+        ],
+        "fov": 58
+      },
+      "actual": {
+        "position": [
+          0.15999999999999998,
+          1.04,
+          -0.20999999999999996
+        ],
+        "quaternion": [
+          -0.07483636965082156,
+          0.15423142005342108,
+          0.011716379009187802,
+          0.9851268513794067
+        ],
+        "fov": 58,
+        "aspect": 1.6
+      },
+      "file": "r03_shelf_close.png"
+    },
+    {
+      "requested": {
+        "name": "r03_pink_rack_side",
+        "position": [
+          0.18,
+          0.09,
+          -0.77
+        ],
+        "target": [
+          0.39,
+          0.025,
+          -0.835
+        ],
+        "fov": 35
+      },
+      "actual": {
+        "position": [
+          0.17999999999999997,
+          0.09,
+          -0.77
+        ],
+        "quaternion": [
+          -0.11530123112640486,
+          -0.5873086861888208,
+          -0.0850096646952331,
+          0.7965848919834599
+        ],
+        "fov": 35,
+        "aspect": 1.6
+      },
+      "file": "r03_pink_rack_side.png"
+    },
+    {
+      "requested": {
+        "name": "r03_microtube_low",
+        "position": [
+          -0.12,
+          0.1,
+          -0.44
+        ],
+        "target": [
+          0.025,
+          0.02,
+          -0.59
+        ],
+        "fov": 35
+      },
+      "actual": {
+        "position": [
+          -0.12,
+          0.09999999999999998,
+          -0.44
+        ],
+        "quaternion": [
+          -0.1687882276826324,
+          -0.3685763103710647,
+          -0.0682445265841638,
+          0.9115946040978479
+        ],
+        "fov": 35,
+        "aspect": 1.6
+      },
+      "file": "r03_microtube_low.png"
+    },
+    {
+      "requested": {
+        "name": "r04_front_low",
+        "position": [
+          0.04,
+          0.12,
+          -0.2
+        ],
+        "target": [
+          0.05,
+          0.04,
+          -0.66
+        ],
+        "fov": 52
+      },
+      "actual": {
+        "position": [
+          0.039999999999999994,
+          0.12000000000000002,
+          -0.1999999999999999
+        ],
+        "quaternion": [
+          -0.08596414386165692,
+          -0.010827405241136743,
+          -0.0009342824980070238,
+          0.9962389574705912
+        ],
+        "fov": 52,
+        "aspect": 1.6
+      },
+      "file": "r04_front_low.png"
+    },
+    {
+      "requested": {
+        "name": "r04_right_reverse",
+        "position": [
+          0.78,
+          0.36,
+          -1.01
+        ],
+        "target": [
+          0.35,
+          0.06,
+          -0.7
+        ],
+        "fov": 48
+      },
+      "actual": {
+        "position": [
+          0.78,
+          0.36,
+          -1.01
+        ],
+        "quaternion": [
+          -0.11603183546657873,
+          0.8608201848749919,
+          0.22669229585452602,
+          0.4406084718548267
+        ],
+        "fov": 48,
+        "aspect": 1.6
+      },
+      "file": "r04_right_reverse.png"
+    },
+    {
+      "requested": {
+        "name": "r04_heater_top",
+        "position": [
+          -0.65,
+          0.55,
+          -0.52
+        ],
+        "target": [
+          -0.57,
+          0.07,
+          -0.72
+        ],
+        "fov": 45
+      },
+      "actual": {
+        "position": [
+          -0.65,
+          0.55,
+          -0.52
+        ],
+        "quaternion": [
+          -0.5335979834089193,
+          -0.15875047018673152,
+          -0.10276158218352845,
+          0.824324898049649
+        ],
+        "fov": 45,
+        "aspect": 1.6
+      },
+      "file": "r04_heater_top.png"
+    },
+    {
+      "requested": {
+        "name": "r04_back_left",
+        "position": [
+          -0.1,
+          0.36,
+          -0.98
+        ],
+        "target": [
+          0.26,
+          0.05,
+          -0.64
+        ],
+        "fov": 48
+      },
+      "actual": {
+        "position": [
+          -0.09999999999999998,
+          0.36000000000000004,
+          -0.98
+        ],
+        "quaternion": [
+          0.10926787712635705,
+          0.8826394216409491,
+          0.2534944138382326,
+          -0.3804586239611886
+        ],
+        "fov": 48,
+        "aspect": 1.6
+      },
+      "file": "r04_back_left.png"
+    }
+  ],
+  "round": "round04",
+  "sceneSha256": "f7f6efbfce82904cf1ca321e400606335cd20034d573315463226a0712a7d545",
+  "sceneBytes": 14972424,
+  "versionVerification": "全新浏览器检查运行时 manifest.round===round04；每个常规视角前再次核对。SHA为父流程提供，未作为视觉验收依据。",
+  "rejectedViews": [
+    {
+      "file": "r04_right_reverse.png",
+      "reason": "自主右后角度被场景表面完全遮挡，实际已打开，不用于物体验收；补拍r04_back_left.png。"
+    }
+  ],
+  "jointCaptureFile": "joints_capture.json"
+}

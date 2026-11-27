@@ -1,0 +1,15 @@
+/* The paper's bench replaces the archived room showcase. */
+.paper-bench-strip .preview-grid { grid-template-columns: 1.3fr 1fr; }
+.bench-preview-frame { background: #edf0f2; }
+.bench-preview-frame a { display: block; width: 100%; height: 100%; }
+.bench-preview-frame img { width: 100%; height: 100%; object-fit: contain; }
+.bench-compare figure { background: transparent; overflow: visible; }
+.bench-compare figure > a { display: block; border-radius: 12px; overflow: hidden; background: #edf0f2; }
+.bench-compare img { width: 100%; aspect-ratio: 8/5; object-fit: contain; }
+.bench-compare figcaption { margin-top: 14px; }
+.bench-compare figcaption strong { color: var(--ink); font-weight: 600; }
+.bench-extra-view img { width: 100%; border-radius: 12px; }
+@media (max-width: 700px) {
+  .paper-bench-strip .preview-grid { grid-template-columns: 1fr; }
+  .bench-compare { grid-template-columns: 1fr; gap: 24px; }
+}

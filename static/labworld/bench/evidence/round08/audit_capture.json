@@ -1,0 +1,197 @@
+{
+  "round": "round08",
+  "renderer": "ANGLE (Mesa, llvmpipe (LLVM 21.1.8 256 bits), OpenGL 4.5)",
+  "errors": [],
+  "records": [
+    {
+      "requested": {
+        "name": "r08_lavender_side",
+        "position": [
+          -0.14,
+          0.065,
+          -0.7
+        ],
+        "target": [
+          0,
+          0.055,
+          -0.7227
+        ],
+        "fov": 40
+      },
+      "extreme": "max",
+      "file": "r08_lavender_side_max.png",
+      "actual": {
+        "position": [
+          -0.14,
+          0.06499999999999999,
+          -0.7
+        ],
+        "quaternion": [
+          -0.026799266071089175,
+          -0.6476524411066101,
+          -0.02280395151025214,
+          0.7611229169209255
+        ],
+        "fov": 40,
+        "aspect": 1.6
+      }
+    },
+    {
+      "requested": {
+        "name": "r08_lavender_side",
+        "position": [
+          -0.14,
+          0.065,
+          -0.7
+        ],
+        "target": [
+          0,
+          0.055,
+          -0.7227
+        ],
+        "fov": 40
+      },
+      "extreme": "min",
+      "file": "r08_lavender_side_min.png",
+      "actual": {
+        "position": [
+          -0.14,
+          0.06499999999999999,
+          -0.7
+        ],
+        "quaternion": [
+          -0.026799266071089175,
+          -0.6476524411066101,
+          -0.02280395151025214,
+          0.7611229169209255
+        ],
+        "fov": 40,
+        "aspect": 1.6
+      }
+    },
+    {
+      "requested": {
+        "name": "r08_lavender_front",
+        "position": [
+          -0.02,
+          0.065,
+          -0.55
+        ],
+        "target": [
+          0,
+          0.055,
+          -0.7227
+        ],
+        "fov": 38
+      },
+      "extreme": "max",
+      "file": "r08_lavender_front_max.png",
+      "actual": {
+        "position": [
+          -0.02,
+          0.06500000000000002,
+          -0.55
+        ],
+        "quaternion": [
+          -0.028676407218557493,
+          -0.057591388040580366,
+          -0.0016549449130223769,
+          0.9979269296145533
+        ],
+        "fov": 38,
+        "aspect": 1.6
+      }
+    },
+    {
+      "requested": {
+        "name": "r08_lavender_front",
+        "position": [
+          -0.02,
+          0.065,
+          -0.55
+        ],
+        "target": [
+          0,
+          0.055,
+          -0.7227
+        ],
+        "fov": 38
+      },
+      "extreme": "min",
+      "file": "r08_lavender_front_min.png",
+      "actual": {
+        "position": [
+          -0.02,
+          0.06500000000000002,
+          -0.55
+        ],
+        "quaternion": [
+          -0.028676407218557493,
+          -0.057591388040580366,
+          -0.0016549449130223769,
+          0.9979269296145533
+        ],
+        "fov": 38,
+        "aspect": 1.6
+      }
+    }
+  ],
+  "picks": [
+    {
+      "xy": [
+        960,
+        540
+      ],
+      "selected": "disposable_tip_4",
+      "label": "Disposable tip 4",
+      "position": [
+        0.43,
+        0.10999999999999999,
+        -0.32
+      ],
+      "file": "ownership_960_540.png"
+    },
+    {
+      "xy": [
+        966,
+        536
+      ],
+      "selected": "disposable_tip_4",
+      "label": "Disposable tip 4",
+      "position": [
+        0.43,
+        0.10999999999999999,
+        -0.32
+      ],
+      "file": "ownership_966_536.png"
+    },
+    {
+      "xy": [
+        951,
+        548
+      ],
+      "selected": "disposable_tip_4",
+      "label": "Disposable tip 4",
+      "position": [
+        0.43,
+        0.10999999999999999,
+        -0.32
+      ],
+      "file": "ownership_951_548.png"
+    },
+    {
+      "xy": [
+        974,
+        532
+      ],
+      "selected": "disposable_tip_4",
+      "label": "Disposable tip 4",
+      "position": [
+        0.43,
+        0.10999999999999999,
+        -0.32
+      ],
+      "file": "ownership_974_532.png"
+    }
+  ]
+}

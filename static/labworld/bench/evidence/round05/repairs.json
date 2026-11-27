@@ -1,0 +1,117 @@
+{
+  "fromRound": "round04",
+  "toRound": "round05",
+  "repairs": [
+    {
+      "issues": [
+        "R03-002",
+        "R04-001",
+        "R00-010"
+      ],
+      "change": "Rebuilt fused heater as clean rounded sloping enclosure, flat stepped aluminum block with 35 regular recessed wells, regular side vent faces, and flush taller blue LCD with source-supported broad display zones. No fabricated brand or numeric reading; aperture count and hidden details remain approximate."
+    },
+    {
+      "issue": "R03-004",
+      "change": "Replaced uniform pale key grid with dark low-profile staggered-width rows, broad modifier/space keys and subdued tiny light legend strokes. No hidden-region exact key layout claimed."
+    },
+    {
+      "issue": "R00-011",
+      "change": "Rebuilt pipette lower halves into short grip shoulders, narrow nearly parallel white shafts and only short terminal tapers; retained source-rest endpoints and dark middle button, added broader curved finger saddle."
+    },
+    {
+      "issue": "R03-005",
+      "change": "Increased foreground microtube-rack width20% and depth15% with rear edge held fixed, keeping round wells and attached low flip caps. This is image-guided proportion correction, not metric measurement."
+    },
+    {
+      "issue": "R00-001",
+      "change": "Opened the two long rack sides between upper/lower rails and sparse uprights while retaining broad slotted end panels. Conserved green/orange/pink gaps. Hidden rack count is not inferred."
+    },
+    {
+      "issue": "R00-006",
+      "change": "Introduced visible pale/clear/darker tube-wall variation and five localized subdued dark/pink lower regions, keeping source-visible cap group and existing pale labels. Contents and hidden loading are illustrative."
+    },
+    {
+      "issue": "R00-008",
+      "change": "Varied stack layer heights (shallow gray/pink, deeper blue) and made upper blue walls substantially opaque, retaining separate lids and latches. No invented package lettering."
+    },
+    {
+      "issue": "R04-002",
+      "change": "Increased the thin cup shell opacity and diffuse roughness while keeping its hollow geometry, taper and spout. Parameters are appearance approximations."
+    },
+    {
+      "issue": "R00-012",
+      "change": "Mapped actual visible source packaging patches and handwritten bench tape onto separate 3D surfaces. Source crop coordinates are archived; hidden sides stay unlabelled."
+    },
+    {
+      "issue": "R00-009",
+      "change": "Replaced equally spaced parallel monitor leads by distinct crossing slack arcs behind the screen. Hidden connectors remain unverified and routes are approximations."
+    },
+    {
+      "issue": "R00-014",
+      "change": "Added very low-amplitude tiled albedo variation from a clear source-table patch, baked to a portable texture. This does not reconstruct exact scratch locations. The source monitor texture is unchanged."
+    }
+  ],
+  "restPoseSeparation": [
+    {
+      "a": "green_empty_rack",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.010898828506469727,
+        0.03400000184774399,
+        0.10288619995117188
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "green_empty_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.1029999852180481,
+        0.03490000218153,
+        -0.008784890174865723
+      ]
+    },
+    {
+      "a": "tipbox_pink",
+      "b": "low_pink_box_2",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.09542804956436157,
+        0.03490000218153,
+        -0.002917349338531494
+      ]
+    },
+    {
+      "a": "clear_box",
+      "b": "orange_rack",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.12000000476837158,
+        0.1275000087916851,
+        -0.05273836851119995
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "pipette_1",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        -0.046287767589092255,
+        0.01920000626027335,
+        0.12913137674331665
+      ]
+    },
+    {
+      "a": "green_rack",
+      "b": "tipbox_lavender",
+      "aabbIntersect": false,
+      "overlapAxesMetres": [
+        0.0991215929389,
+        0.02531086839735508,
+        -0.03690624237060547
+      ]
+    }
+  ],
+  "closure": "Repairs require independent visual review; no automatic issue closure."
+}
